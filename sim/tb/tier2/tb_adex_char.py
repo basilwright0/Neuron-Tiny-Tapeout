@@ -43,10 +43,11 @@ def dut_line():
         return DUT
     import re
     txt = open(PEX).read().replace("\n+", " ")
-    ports = re.search(r"^\.subckt adex_a1 (.*)$", txt, re.M).group(1).split()
+    m = re.search(r"^\.subckt (adex_a1\w*) (.*)$", txt, re.M)   # adex_a1 or a re-layout variant (adex_a1_rpD)
+    cell, ports = m.group(1), m.group(2).split()
     want = DUT.split()[1:-1]
     names = dict(zip(want, want)); names["vss"] = "0"
-    return "XA " + " ".join(names.get(p, "0" if p == "VSUBS" else p) for p in ports) + " adex_a1"
+    return "XA " + " ".join(names.get(p, "0" if p == "VSUBS" else p) for p in ports) + " " + cell
 
 
 def lib():

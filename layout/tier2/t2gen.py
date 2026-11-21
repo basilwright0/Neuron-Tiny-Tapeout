@@ -335,7 +335,9 @@ def build():
         L.p("psubdiff", r)
     m1ring = [(0, 0, W, RING), (0, H - RING, W, H)] + [(0, ys, W, ys + RING) for ys in VSS_STRIPES]
     for x0 in (0, W - RING):
-        gaps = [(ry[0] - 0.30, ry[1] + 0.30) for ry, mode in rails if mode == "full" or (x0 == 0 and mode == "left")]
+        # sorted by y: NWELLS may list a lower "left" well after a higher one (adex_a1_rpC/rpD); unsorted gaps left
+        # the ring segment over the lower vdd rail (vdd-vss short) and drew a negative-height segment
+        gaps = sorted((ry[0] - 0.30, ry[1] + 0.30) for ry, mode in rails if mode == "full" or (x0 == 0 and mode == "left"))
         y = 0
         for g0, g1 in gaps:
             m1ring.append((x0, y, x0 + RING, g0))
