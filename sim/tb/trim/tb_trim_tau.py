@@ -35,6 +35,19 @@ B1PEX = REPO / "layout" / "bias" / "out" / "bias_b1_pex.spice"
 DEC = "\n".join(f"Bc{k} c{k} 0 V = 3.3*(floor(v(code)/{2**k}+0.01) - 2*floor(v(code)/{2**(k+1)}+0.01))"
                 for k in range(4))
 DV = 0.01
+# TRIM_PEX=1: use the extracted trim_tau4 layout (layout/slot/out/trim_tau4_pex.spice, C only) instead of the schematic.
+TRIM_PEX = os.environ.get("TRIM_PEX") == "1"
+
+
+def trim_include():
+    if not TRIM_PEX:
+        return include('trim/trim_tau.spice')
+    src = (REPO / "layout" / "slot" / "out" / "trim_tau4_pex.spice").read_text()
+    src = re.sub(r"(?m)^\.subckt trim_tau4 ", ".subckt trim_tau4_pex ", src)
+    p = OUT / "trim_tau4_pex.inc"
+    p.write_text(src + "\n.subckt trim_tau4 aux vbn_leak c0 c1 c2 c3 vdd vss\n"
+                 "Xpex vss aux vbn_leak c2 c3 c1 c0 vdd trim_tau4_pex\n.ends trim_tau4\n")
+    return f".include {p}"
 EL_OF = lambda S: 1.50 if S >= 300 else sb.EL     # firmware rule: EL ~1.5 V above S ~300 (leak OTA headroom)
 
 
@@ -99,7 +112,8 @@ def body(S, i0, pex=False, code_src="Vcode code 0 0", vbias=None, el=None):
     masters = (sb.MASTERS.format(ib=b.ib, i_ref=b.i_ref, i_st=b.i_st, i_syn=1e-15) if vbias is None else
                "\n".join(f"V{n} {n} 0 {v}" for n, v in vbias.items() if n != "vbl"))
     masters = "\n".join(ln for ln in masters.splitlines() if "vbl" not in ln)    # vbn_leak comes from B1
-    return f"""{include(*sb.LIBS, 'trim/trim_tau.spice')}
+    return f"""{include(*sb.LIBS)}
+{trim_include()}
 {b1(S, i0, pex)}
 Vdd vdd 0 3.3
 Vel el 0 {el}
@@ -198,7 +212,7 @@ def vbl_settle(arg):
     srcs = "\n".join(f"Vi0{k} i0b{k} 0 " + ("3.3" if k == 0 else pw if k == 3 else "0") for k in range(5))
     cells = "\n".join(f"XC{j} aux{j} vbl c0 c1 c2 c3 vdd 0 trim_tau4\nXTP{j} 0 aux{j} 0 0 nfet_03v3 W=2u L=4u"
                       for j in range(ncell))
-    bod = f"""{include('trim/trim_tau.spice')}
+    bod = f"""{trim_include()}
 {b1(10.0, 0, i0_nodes=True)}
 Vdd vdd 0 3.3
 {srcs}
@@ -248,7 +262,7 @@ if __name__ == "__main__":
         st = {} if (quick or "nosettle" in sys.argv) else dict(p.map(settle, (27, 85)))
         vs = {} if (quick or "nosettle" in sys.argv) else \
             dict(p.map(vbl_settle, [(t, n) for t in (27, 85) for n in (0, 2)]))
-    (OUT / "trim_tau.json").write_text(json.dumps(dict(cases=res, mc=mcr, settle=st, vbl_settle={f"{k[0]}_{k[1]}": v for k, v in vs.items()}), indent=1))
+    (OUT / ("trim_tau" + ("_trimpex" if TRIM_PEX else "") + ".json")).write_text(json.dumps(dict(cases=res, mc=mcr, settle=st, vbl_settle={f"{k[0]}_{k[1]}": v for k, v in vs.items()}), indent=1))
     L = [f"tau trim trim_tau4 rev B (vbn_leak / vss reference) with the full bias_b1 rev C"
          " (LVS reference; 'p' = extracted) on vbn_leak",
          "ratio = g_P / g_S = tau_S / tau_P of a schematic P slot (aux from trim_tau4) vs an S slot, vm = EL;"
@@ -280,4 +294,4 @@ if __name__ == "__main__":
                      f" {b['down'] * 1e3:.2f} ms (to 1 %)")
     txt = "\n".join(L)
     print(txt)
-    (OUT / "trim_tau_summary.txt").write_text(txt + "\n")
+    (OUT / ("trim_tau_summary" + ("_trimpex" if TRIM_PEX else "") + ".txt")).write_text(txt + "\n")
