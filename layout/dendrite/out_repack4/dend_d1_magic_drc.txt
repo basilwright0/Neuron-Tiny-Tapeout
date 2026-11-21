@@ -1,0 +1,4 @@
+magic DRC, style drc(full), cell dend_d1: 2 error tiles
+2	Metal1 spacing < 0.23um (M1.2a)
+	31.75 25.95 31.765 26.16
+	31.995 25.95 32.25 26.16

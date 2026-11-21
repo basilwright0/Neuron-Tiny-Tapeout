@@ -1,0 +1,8 @@
+2891 parasitic capacitors in dend_d1_pex.spice
+Cfb  (spk-vs coupling, MOM + routing) = 7.97 fF   (target 8 fF +-25 %: 6.0 .. 10.0)
+vs   total wiring capacitance =  22.63 fF; largest couplings: spk 7.97, vss 4.26, vdd 1.45, vbn_leak 0.81, a_9244_2474# 0.75, vbp_st 0.67, vsrc 0.67, a_6680_5520# 0.47, m1_1288_2330# 0.39, a_488_5520# 0.37, a_6594_420# 0.36, el 0.33, hold 0.28, vbn_ref 0.27, d1 
+d1   total wiring capacitance =  27.80 fF; largest couplings: vss 5.75, vdd 2.65, el 2.57, a_268_18520# 2.32, vbn_leak 1.10, a_5268_9138# 0.89, hold 0.78, vbp_syn 0.77, a_5524_11840# 0.74, vbp_st 0.74, a_6140_9234# 0.73, a_3136_4480# 0.67, a_488_12040# 0.57, en 
+d2   total wiring capacitance =  14.49 fF; largest couplings: vss 3.38, vdd 1.20, hold 0.88, el 0.61, a_268_18520# 0.57, sta 0.54, vbn_leak 0.51, vbp_syn 0.51, m1_2678_13100# 0.47, a_5516_15680# 0.44, en 0.41, a_3136_4480# 0.38, a_6140_14314# 0.31, m1_7150_14180
+y2   total wiring capacitance =   0.00 fF; largest couplings: 
+vep  total wiring capacitance =   0.00 fF; largest couplings: 
+spk  total wiring capacitance =  32.46 fF; largest couplings: vs 7.97, vss 7.01, vdd 4.98, mreset 4.09, vbn_leak 1.02, vbp_st 0.81, a_9244_2474# 0.64, a_8248_5320# 0.64, abus 0.56, a_6594_420# 0.49, vreset 0.38, a_268_18520# 0.37, a_3136_4480# 0.36, vbn_ref 0.32
