@@ -94,6 +94,37 @@ CFG["adex_a1"] = dict(
     LABEL_NETS=["vm", "vw"],
 )
 
+# A1 re-pack (MIL-133, 2026-11-21): same netlist, frame (38 x 73) and pins. Cw (XA.XCW) moves from its own row at
+# the top to the bottom-left corner, under the Metal2 spine (devices are Metal1/poly only there), in its own n-well
+# whose tap rail runs left to the vdd spine line. The caps row and the y 11.6 row shift right past that well. The
+# router, the spine and the n-well stop at YTOP, so the strip YTOP .. H - RING is empty (top-level routing space;
+# with H = YTOP + 0.6 it is the smaller 38 x ~63 frame of option (c), every pin unchanged).
+def _a1_repack(ytop):
+    rows = [r for r in CFG["adex_a1"]["ROWS"] if r[-1] != ["XA.XCW"] and r[0] not in (1.6, 11.6)]
+    rows = [(2.95, 2.0, ["XA.XCW"]),
+            (1.6, 11.4, 1.3, ["XC.XC", "XR.XCR.XC"]),
+            (1.6, 33.6, ["XP.XT0.XMF"]),
+            (11.6, 12.0, 1.2, ["XS.XNA", "XS.XNB", "XS.XMR", "XR.XSW"])] + rows
+    hm3 = [(n, y, [12.4] if n == "sta" else xs) for n, y, xs in CFG["adex_a1"]["HM3"]]
+    return dict(CFG["adex_a1"], cell="adex_a1", ROWS=rows, UNDER_SPINE={"XA.XCW"}, HM3=hm3, SPINE_TOP=ytop - 0.4, REGIONS=[(0.0, ytop)],
+                NWELLS=[(9.0, 42.4, 36.6, ytop - 0.8), (1.4, 1.4, 10.6, 11.0, "left")],
+                MOMS=[dict(a="spk", b="vm", x=26.0, y=1.6, nf=12, lf=3.6)])
+
+
+def _a1_repack_mid(ytop):
+    """Variant: Cw under the spine in the middle (y 29-38.6, left of the y 31.4 row, in the 33-39 routing band);
+    the bottom rows stay where they are, the y 31.4 row shifts right by 1.7 um."""
+    rows = [r for r in CFG["adex_a1"]["ROWS"] if r[-1] != ["XA.XCW"]]
+    rows = [(r[0], 11.3) + tuple(r[2:]) if r[0] == 31.4 else r for r in rows] + [(29.95 + 0.0, 2.0, ["XA.XCW"])]
+    return dict(CFG["adex_a1"], cell="adex_a1", ROWS=rows, UNDER_SPINE={"XA.XCW"}, SPINE_TOP=ytop - 0.4,
+                REGIONS=[(0.0, ytop)], NWELLS=[(9.0, 42.4, 36.6, ytop - 0.8), (1.4, 28.6, 10.6, 38.6, "left")])
+
+
+CFG["adex_a1_rpA"] = _a1_repack(62.4)
+CFG["adex_a1_rpC"] = _a1_repack_mid(62.4)
+CFG["adex_a1_rpD"] = _a1_repack_mid(64.4)
+CFG["adex_a1_rpB"] = _a1_repack(64.4)
+
 # ---------------------------------------------------------------------------- S1
 _NOV_N = [f"XN.{d}" for d in ("Xi0.XN", "XO1.XN1", "XO1.XN2", "Xd1.XN", "Xd2.XN", "XO2.XN1", "XO2.XN2", "Xd3.XN",
                               "Xd4.XN")]
@@ -156,6 +187,7 @@ def select(cell):
     g["HM3"] = c.get("HM3", [])
     g["SPINE_SIDE"] = c.get("SPINE_SIDE", "right")
     g["PIN_EDGE"] = c.get("PIN_EDGE", "top")
+    g["SPINE_TOP"] = c.get("SPINE_TOP", round(c["H"] - RING - 0.4, 3))   # bottom-pin spine: top end of the lines
     n = len(SPINE)
     if SPINE_SIDE == "right":
         vx = round(W - RING - 0.55, 3)
@@ -323,7 +355,7 @@ def build():
     colx = {}
     for net, x, w in COLS:
         if PIN_EDGE == "bottom":     # pins at the bottom edge: the line runs from y = 0 to below the top ring
-            r = (x - w / 2, 0, x + w / 2, H - RING - 0.4)
+            r = (x - w / 2, 0, x + w / 2, SPINE_TOP)
         else:
             r = (x - w / 2, RING + 0.4, x + w / 2, H)
         if net in BRIDGE_NETS:   # antenna: cut into short Metal2 pieces joined by Metal3 jumpers
@@ -338,7 +370,7 @@ def build():
         ly = (0.1, 0.5) if PIN_EDGE == "bottom" else (H - 0.5, H - 0.1)
         L.labels.append((net, "metal2", (r[0], ly[0], r[2], ly[1]), "power" if net == "vdd" else "signal"))
     for ry, mode in rails:
-        if mode == "full":
+        if mode == "full" or (mode == "left" and SPINE_SIDE == "left"):
             via(L, colx["vdd"], (ry[0] + ry[1]) / 2, obst, "vdd", w=0.6)
     # Metal3 digital lines with via2 drops onto Metal2 pads (one router terminal per net)
     for k, ln in enumerate(M3LINES):
@@ -719,7 +751,7 @@ def check_overlaps(insts):
     else:
         xmin, xmax = max(x for n, x, w in COLS) + 1.0, W - RING - 0.3
     for n, b in boxes:
-        if b[0] < xmin or b[2] > xmax or b[3] > H - RING - 0.3:
+        if (b[0] < xmin and n not in CFG[CELL].get("UNDER_SPINE", ())) or b[2] > xmax or b[3] > H - RING - 0.3:
             print("  OUTSIDE", n, b)
             bad += 1
         for k, r in KEEPOUT.items():
@@ -753,7 +785,7 @@ def main():
     if "place" in sys.argv:
         preview(L, insts, [], HERE / "out" / f"preview_place_{CELL}.png")
         return 0
-    key = hashlib.sha1(repr((PLACE, COLS, HM3, PIN_EDGE, sorted(BRIDGE_NETS), BRIDGES, M3LINES, M3INT, FEEDS, REGIONS, KEEPOUT, NWELLS, VSS_STRIPES, MOMS, W, H,
+    key = hashlib.sha1(repr((PLACE, COLS, SPINE_TOP, HM3, PIN_EDGE, sorted(BRIDGE_NETS), BRIDGES, M3LINES, M3INT, FEEDS, REGIONS, KEEPOUT, NWELLS, VSS_STRIPES, MOMS, W, H,
                              PINS, open(HERE / "router.py").read())).encode()).hexdigest()
     cache = HERE / "out" / f"route_cache_{CELL}{os.environ.get('T2TAG', '')}.json"
     if cache.exists() and ("reuse!" in sys.argv or ("reuse" in sys.argv and json.loads(cache.read_text())["key"] == key)):

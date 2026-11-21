@@ -43,7 +43,7 @@ for k, v in c.most_common():
     print(f"  {v:5d}  {k}")
 PY
     case $CELL in
-        adex_a1)   NODES=vm,vw,spk,vr; PAIRS=spk-vm ;;
+        adex_a1*)  NODES=vm,vw,spk,vr; PAIRS=spk-vm ;;
         scdend_s1*) NODES=vs,d,ca,cl,spk; PAIRS=spk-vs,ca-vss,cl-vss,ca-d,ca-vs ;;
     esac
     python3 pex_summary.py out/${CELL}_pex.spice $CELL $NODES $PAIRS > out/${CELL}_pex_summary.txt || true

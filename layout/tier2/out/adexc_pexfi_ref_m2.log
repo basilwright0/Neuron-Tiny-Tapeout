@@ -1,0 +1,6 @@
+250pA_noadapt    n= 24 runts=0 f0= 6126.2 fss= 6126.1 ratio=1.000 b=nan tau_w=nan
+250pA_adapt      n= 11 runts=0 f0= 4913.6 fss= 2456.9 ratio=2.000 b=35.42 tau_w=0.878
+400pA_noadapt    n= 39 runts=0 f0= 9869.2 fss= 9867.0 ratio=1.000 b=nan tau_w=nan
+400pA_adapt      n= 20 runts=0 f0= 8920.9 fss= 4555.3 ratio=1.958 b=42.26 tau_w=0.893
+700pA_noadapt    n= 63 runts=0 f0=15734.5 fss=15691.2 ratio=1.003 b=nan tau_w=nan
+700pA_adapt      n= 38 runts=0 f0=15137.4 fss= 8652.3 ratio=1.750 b=45.49 tau_w=0.917
