@@ -16,6 +16,8 @@ corner = sys.argv[1] if len(sys.argv) > 1 else "typical"
 temp = int(sys.argv[2]) if len(sys.argv) > 2 else 27
 PEX = "pex" in sys.argv[3:]          # post-layout: dend_d1 from layout/dendrite/out/dend_d1_pex.spice
 NS = (2, 3, 4, 5, 6) if PEX else (1, 2, 3, 4, 6)
+# D1_PEX: alternative extracted netlist (e.g. a re-pack compared against the committed layout)
+PEXF = __import__("os").environ.get("D1_PEX", "/work/layout/dendrite/out/dend_d1_pex.spice")
 
 
 def pex_dut():
@@ -25,7 +27,7 @@ def pex_dut():
     sch = [t for t in re.search(r"^\.subckt dend_d1 (.*)$", src, re.M).group(1).split() if "=" not in t]
     m = dict(zip(sch, DUT.split()[1:-1]))
     m["VSUBS"] = "0"
-    pex = open("/work/layout/dendrite/out/dend_d1_pex.spice").read().replace("\n+", " ")
+    pex = open(PEXF).read().replace("\n+", " ")
     ports = re.search(r"^\.subckt dend_d1 (.*)$", pex, re.M).group(1).split()
     return "XD " + " ".join(m[p] for p in ports) + " dend_d1"
 
@@ -34,7 +36,7 @@ def dut_cells():
     if not PEX:
         return cells(), DUT
     return (include("neuron/membrane.spice", "neuron/lif.spice", "readout/readout.spice", "dendrite/dtrim.spice") +
-            "\n.include /work/layout/dendrite/out/dend_d1_pex.spice", pex_dut())
+            "\n.include " + PEXF, pex_dut())
 
 
 IW, TW, TI, T0 = 1.0e-9, 10e-6, 25e-6, 2e-3

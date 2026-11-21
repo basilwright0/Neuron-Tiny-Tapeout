@@ -52,3 +52,14 @@ Build used: `scripts/eda.sh "ROUTE_HW=1.5 SKIPDEV=1 bash layout/dendrite/build.s
 | Post-layout synapse test (typical 27, `tb_synapse.py typical 27 pex`) | Clustered: plateau and a 17-spike burst from N = 4 per input (schematic: N = 3). Distributed: nothing up to N = 6. Single-pulse EPSP 45 mV (schematic 63). |
 
 There are no hand patches (`PATCHES` is empty). Closing fills that would violate other-net spacing are now dropped automatically.
+
+## Re-pack 65.5 × 104 (MIL-133, opt-in, not yet verified)
+
+`D1_DW=3.0` (`REPACK = DW < 7.5`) selects a re-packed placement. The default 7.5 is byte-identical to the 70 × 104 placement above.
+- Two soma detector pfets (XS.XD.XS3, XK) move to the short pmos row.
+- Each subunit timer's XMF/XME/XMB move into the pocket east of the detector nmos.
+- The XK/XQ rows start at x 41.5.
+- The row 88.6 gap is 0.75.
+
+Every row then ends left of XF = 50.9. The frame is 4.5 µm narrower (−468 µm²), and the spine pins move 4.5 µm west with the right edge. Status: regions 0 and 1 route clean. The first region-2 trial (with XSW in the cap row) kept a 3-net XP2.o1/o2/ot conflict; the current rows put XSW back in the OTA row. The gate is `REUSE_REGIONS=0 D1_DW=3.0 bash layout/dendrite/vm_gate.sh build` (route + DRC/LVS/PEX + `tb_synapse`/`tb_cnode` PEX benches). Compare against `bash layout/dendrite/vm_gate.sh ref` (committed PEX in `out_ref/`, results in `out_ref/bench_ref_*.txt`).
+`area_breakdown.py` prints the device / tap / metal / empty breakdown per functional block.

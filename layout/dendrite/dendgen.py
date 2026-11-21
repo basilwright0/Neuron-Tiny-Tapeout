@@ -28,6 +28,9 @@ U = 200
 # moved into the cell; the old 62.5 um width (floorplan box x 132-194.5) no longer holds the rows, so the
 # cell is DW wider (spine, feeds and wells move right with it). See README.
 DW = float(__import__("os").environ.get("D1_DW", "7.5"))
+# MIL-133 re-pack: D1_DW < 7.5 (3.0 = 65.5 um wide) moves 2 soma detector pfets to the short pmos row, pulls the
+# plateau XK/XQ rows 3 um west and tightens row 88.6 so every row ends left of XF = 47.9 + DW
+REPACK = DW < 7.5
 W, H = 62.5 + DW, 104.0
 RING = 0.60
 XF = 47.9 + DW          # right end of the device field (n-wells)
@@ -101,14 +104,14 @@ ROWS = [
     (11.6, 0.9, ota("XS.XL") + ota("XA1.XA") + ["XS.XD.Xi4.XN"]),
     (18.4, 0.9, ["XS.XD.XNI", "XS.XD.XN2", "XS.XD.XN3", "XWS", "XI.XN", "XWC", "XEP.XN", "XMR"] + ota("XA1.XB")),
     (25.6, 2.0, ["XS.XL.XP1", "XS.XL.XP2", "XA1.XA.XP1", "XA1.XA.XP2", "XA1.XA.XHO", "XA1.XB.XP1", "XA1.XB.XP2",
-                 "XA1.XB.XHO", "XEP.XPD", "XEP.XPM", "XS.XD.XS3", "XS.XD.XK"]),
+                 "XA1.XB.XHO", "XEP.XPD", "XEP.XPM"] + ([] if REPACK else ["XS.XD.XS3", "XS.XD.XK"])),
     (30.4, 2.0, ["XS.XD.XPS", "XS.XD.XPI", "XS.XD.XS2", "XS.XD.XP2", "XS.XD.XP3", "XS.XD.Xi4.XP",
-                 "XS.XR.Xi.XP", "XS.XR.XPC", "XI.XP", "XS.XHL"] + trim("XR1", "pmos")),
+                 "XS.XR.Xi.XP", "XS.XR.XPC", "XI.XP", "XS.XHL"] + trim("XR1", "pmos") + (["XS.XD.XS3", "XS.XD.XK"] if REPACK else [])),
     # trim 1 (d1, nibble 7): ladder + switches in one row in the free band above the soma well
     (34.8, 2.0, trim("XR1", "lad") + trim("XR1", "sw")),
     # ---------------- d2's axial pair + trim-2 switches, top well (d2 pair pmos, steering pmos, trim-2 pmos),
     # steering nmos + trim-2 ladder
-    (88.6, 0.9, ota("XA2.XA") + ota("XA2.XB") + trim("XR2", "sw")),
+    (88.6, 0.9, 0.75 if REPACK else GAP, ota("XA2.XA") + ota("XA2.XB") + trim("XR2", "sw")),
     (94.8, 2.0, ["XA2.XA.XP1", "XA2.XA.XP2", "XA2.XA.XHO", "XA2.XB.XP1", "XA2.XB.XP2", "XA2.XB.XHO",
                  "XB.XI.XP", "XB.XP1", "XB.XP2"] + trim("XR2", "pmos")),
     (99.4, 0.9, ["XB.XI.XN", "XB.XN1", "XB.XD1", "XB.XN2", "XB.XD2"] + trim("XR2", "lad")),
@@ -119,6 +122,9 @@ def sub_rows(y0, P, L, C, T, Y):
     """d1/d2 compartment: cap, synapse (own n-well), timer/detector rows, leak+plateau OTA row, pmos row;
     the subunit's gap trim R fills the right side (switches after the timer, ladder in a row between timer and
     detector and after the detector, pmos switches in the short top pmos row)."""
+    # re-pack: the subunit timer moves from the end of the OTA row into the pocket east of the detector nmos
+    # (XMF/XME/XMB east of the detector nmos, XSW stays at the end of the OTA row; frees x 40-49 there)
+    TIM = [f"{T}.XMF", f"{T}.XME", f"{T}.XMB", f"{T}.XSW"]
     return [
         (y0, 0.9, [f"{C}.XC"]),
         (y0 + 0.6, 10.5, [f"{Y}.XNA", f"{Y}.XNB", f"{Y}.XMR"]),
@@ -127,13 +133,13 @@ def sub_rows(y0, P, L, C, T, Y):
         (y0, 22.5, [f"{P}.XCT.XC", f"{P}.XTI", f"{P}.XTS", f"{P}.XS1", f"{P}.XS2", f"{P}.XS3"]),
         (y0 + 6.0, 22.5, 1.5, [f"{P}.XDT.XNI", f"{P}.XDT.XN2", f"{P}.XDT.XN3", f"{P}.XDT.XON",
                                f"{P}.XDT.XNH", f"{P}.XDT.XNE"]),
-        (y0 + 11.6, 0.9, ota(L) + [f"{P}.XOM1", f"{P}.XOM2",
-                                   f"{P}.XOTA", f"{P}.XOTB", f"{T}.XMF", f"{T}.XME", f"{T}.XMB", f"{T}.XSW"]),
+        (y0 + 11.6, 0.9, ota(L) + [f"{P}.XOM1", f"{P}.XOM2", f"{P}.XOTA", f"{P}.XOTB"] + (TIM[3:] if REPACK else TIM)),
         (y0 + 18.8, 2.0, 0.9, [f"{L}.XP1", f"{L}.XP2", f"{P}.XOP1", f"{P}.XOP2", f"{P}.XHP", f"{P}.XTP",
                                f"{P}.XDT.XPS", f"{P}.XDT.XPI", f"{P}.XDT.XS2", f"{P}.XDT.XP2", f"{P}.XDT.XS3",
                                f"{P}.XDT.XP3", f"{P}.XDT.XOP"]),
+    ] + ([(y0 + 6.0, 41.2, 0.9, TIM[:3])] if REPACK else []) + [
         # detector reset keeper + pull-up: a short second pmos row in the top of the same well
-        (y0 + 21.0, 44.5, [f"{P}.XDT.XK", f"{P}.XDT.XQ"]),
+        (y0 + 21.0, 41.5 if REPACK else 44.5, [f"{P}.XDT.XK", f"{P}.XDT.XQ"]),
     ]
 
 

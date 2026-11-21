@@ -1,0 +1,10 @@
+[typical_27] N=2 clustered  : d1 peak +   70 mV, d2 peak +   10 mV, plateau d1=False d2=False, soma spikes 0
+[typical_27] N=2 distributed: d1 peak +   44 mV, d2 peak +   47 mV, plateau d1=False d2=False, soma spikes 0
+[typical_27] N=3 clustered  : d1 peak +   88 mV, d2 peak +   15 mV, plateau d1=False d2=False, soma spikes 0
+[typical_27] N=3 distributed: d1 peak +   56 mV, d2 peak +   60 mV, plateau d1=False d2=False, soma spikes 0
+[typical_27] N=4 clustered  : d1 peak +  718 mV, d2 peak +   22 mV, plateau d1=True d2=False, soma spikes 17
+[typical_27] N=4 distributed: d1 peak +   66 mV, d2 peak +   71 mV, plateau d1=False d2=False, soma spikes 0
+[typical_27] N=5 clustered  : d1 peak +  718 mV, d2 peak +   23 mV, plateau d1=True d2=False, soma spikes 17
+[typical_27] N=5 distributed: d1 peak +   75 mV, d2 peak +   79 mV, plateau d1=False d2=False, soma spikes 0
+[typical_27] N=6 clustered  : d1 peak +  718 mV, d2 peak +   23 mV, plateau d1=True d2=False, soma spikes 17
+[typical_27] N=6 distributed: d1 peak +   82 mV, d2 peak +   86 mV, plateau d1=False d2=False, soma spikes 0
