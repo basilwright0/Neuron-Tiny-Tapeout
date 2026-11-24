@@ -1,0 +1,51 @@
+inst,cell,role,x0,y0,x1,y1,area
+ax,adex_a1,ADEX neuron (A1),129.06,139.98,167.1,213.02,2778.4
+b1,bias_b1,B1 bias generator,103.05,12.5,345.0,126.5,27582.3
+ctrl,neuron_ctrl,C1 control macro (neuron_ctrl),170.0,151.0,336.0,317.0,27556.0
+d1,dend_d1,D1 dendrite neuron,7.95,11.98,77.99,116.02,7287.0
+r1,r1_ua1,R1 readout corner,261.98,0.0,302.02,54.02,2163.0
+s00,slot_ref,neuron REF,7.98,139.98,36.02,185.76,1283.7
+s01,slot_ah_h,neuron H1,35.98,139.98,64.02,185.76,1283.7
+s02,slot_ah_p,neuron P3,63.98,139.98,92.02,185.76,1283.7
+s10,slot_ah_p,neuron P2,7.98,185.72,36.02,231.5,1283.7
+s11,slot_ah_h,neuron H2,35.98,185.72,64.02,231.5,1283.7
+s12,slot_ah_h,neuron H3,63.98,185.72,92.02,231.5,1283.7
+s13,slot_cmp_h,neuron CMP,91.98,139.98,120.02,231.5,2566.2
+s20,cslot_ah,neuron S1,7.98,231.46,36.02,260.92,826.1
+s21,cslot_ah,neuron S2,35.98,231.46,64.02,260.92,826.1
+s22,cslot_ah,neuron S3,63.98,231.46,92.02,260.92,826.1
+s23,cslot_ah_f,neuron F1,91.98,231.46,120.02,260.92,826.1
+s30,czslot_ah_f,neuron F2,7.98,260.88,36.02,295.21,962.6
+s31,czslot_ah_f,neuron F3,35.98,260.88,64.02,295.21,962.6
+s32,czslot_ah_50,neuron AH50,63.98,260.88,92.02,295.21,962.6
+s33,czslot_ah_400,neuron AH400,91.98,260.88,120.02,295.21,962.6
+tau0,trim_tau4,"tau trim TE0 (col 0, P2)",7.98,117.98,45.02,129.82,438.6
+tau2,trim_tau4,"tau trim TE2 (col 2, P3)",63.98,117.98,101.02,129.82,438.6
+stdcell,gf180mcu_fd_sc_mcu7t5v0__nor3_1,std cell (tie/glue),290.01,129.97,295.35,134.75,25.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__or4_1,std cell (tie/glue),283.29,129.97,290.87,134.75,36.2
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),282.17,129.97,284.15,134.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),282.17,135.97,284.15,140.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__nor3_1,std cell (tie/glue),283.29,135.97,288.63,140.75,25.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__nor3_1,std cell (tie/glue),287.77,135.97,293.11,140.75,25.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),296.73,135.97,298.71,140.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__nor3_1,std cell (tie/glue),292.25,135.97,297.59,140.75,25.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__inv_1,std cell (tie/glue),298.97,129.97,302.07,134.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__inv_1,std cell (tie/glue),296.73,129.97,299.83,134.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__inv_1,std cell (tie/glue),294.49,129.97,297.59,134.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),301.21,129.97,303.19,134.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),33.17,317.97,35.15,322.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__tieh,std cell (tie/glue),30.93,317.97,34.03,322.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),40.45,317.97,42.43,322.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__tieh,std cell (tie/glue),38.21,317.97,41.31,322.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__tieh,std cell (tie/glue),45.49,317.97,48.59,322.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),47.73,317.97,49.71,322.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),55.01,317.97,56.99,322.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__tieh,std cell (tie/glue),52.77,317.97,55.87,322.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),62.29,317.97,64.27,322.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__tieh,std cell (tie/glue),60.05,317.97,63.15,322.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),69.57,317.97,71.55,322.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__tieh,std cell (tie/glue),67.33,317.97,70.43,322.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),76.85,317.97,78.83,322.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__tieh,std cell (tie/glue),74.61,317.97,77.71,322.75,14.8
+stdcell,gf180mcu_fd_sc_mcu7t5v0__filltie,std cell (tie/glue),84.13,317.97,86.11,322.75,9.5
+stdcell,gf180mcu_fd_sc_mcu7t5v0__tieh,std cell (tie/glue),81.89,317.97,84.99,322.75,14.8
