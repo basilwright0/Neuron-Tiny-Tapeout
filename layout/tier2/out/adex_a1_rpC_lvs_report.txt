@@ -1,0 +1,140 @@
+
+Circuit 1 cell pfet_03v3 and Circuit 2 cell pfet_03v3 are black boxes.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell pfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: pfet_03v3                       |Circuit 2: pfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_03v3 and pfet_03v3 are equivalent.
+
+Circuit 1 cell nfet_03v3 and Circuit 2 cell nfet_03v3 are black boxes.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell nfet_03v3 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: nfet_03v3                       |Circuit 2: nfet_03v3                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_03v3 and nfet_03v3 are equivalent.
+Flattening unmatched subcell p_w0p22_l1 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell p_w2_l4 in circuit adex_a1_rpC (0)(4 instances)
+Flattening unmatched subcell n_w2_l4 in circuit adex_a1_rpC (0)(2 instances)
+Flattening unmatched subcell n_w4_l1 in circuit adex_a1_rpC (0)(2 instances)
+Flattening unmatched subcell n_w0p5_l0p28 in circuit adex_a1_rpC (0)(9 instances)
+Flattening unmatched subcell p_w1_l0p5 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell n_w1_l0p28 in circuit adex_a1_rpC (0)(5 instances)
+Flattening unmatched subcell n_w0p5_l0p5 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell p_w1_l0p28 in circuit adex_a1_rpC (0)(13 instances)
+Flattening unmatched subcell n_w1_l0p5 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell p_w1_l2 in circuit adex_a1_rpC (0)(7 instances)
+Flattening unmatched subcell n_w0p22_l15 in circuit adex_a1_rpC (0)(3 instances)
+Flattening unmatched subcell n_w0p22_l8 in circuit adex_a1_rpC (0)(2 instances)
+Flattening unmatched subcell n_w0p22_l2 in circuit adex_a1_rpC (0)(3 instances)
+Flattening unmatched subcell n_w8_l1 in circuit adex_a1_rpC (0)(2 instances)
+Flattening unmatched subcell p_w2_l0p5 in circuit adex_a1_rpC (0)(2 instances)
+Flattening unmatched subcell n_w2_l2 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell n_w7p07_l7p07 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell p_w0p22_l8 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell n_w4_l2 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell n_w3p54_l3p54 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell p_w7p07_l7p07 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell p_w0p5_l1 in circuit adex_a1_rpC (0)(1 instance)
+Flattening unmatched subcell p_w4_l0p5 in circuit adex_a1_rpC (0)(1 instance)
+
+Class adex_a1_rpC (0):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: adex_a1_rpC                     |Circuit 2: adex_a1_rpC                     
+-------------------------------------------|-------------------------------------------
+pfet_03v3 (32->31)                         |pfet_03v3 (32) **Mismatch**                
+nfet_03v3 (34)                             |nfet_03v3 (34)                             
+Number of devices: 65 **Mismatch**         |Number of devices: 66 **Mismatch**         
+Number of nets: 53 **Mismatch**            |Number of nets: 55 **Mismatch**            
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: adex_a1_rpC                     |Circuit 2: adex_a1_rpC                     
+
+---------------------------------------------------------------------------------------
+Net: vss                                   |Net: vss                                   
+  nfet_03v3/(1|3) = 17                     |  nfet_03v3/(1|3) = 15                     
+  nfet_03v3/4 = 34                         |  nfet_03v3/4 = 34                         
+  pfet_03v3/(1|3) = 22                     |  pfet_03v3/(1|3) = 4                      
+  pfet_03v3/4 = 31                         |                                           
+                                           |                                           
+Net: a_3224_9320#                          |Net: XL.a                                  
+  pfet_03v3/(1|3) = 3                      |  nfet_03v3/(1|3) = 1                      
+  pfet_03v3/2 = 1                          |  pfet_03v3/(1|3) = 1                      
+  nfet_03v3/(1|3) = 3                      |  pfet_03v3/2 = 2                          
+  nfet_03v3/2 = 1                          |                                           
+                                           |                                           
+(no matching net)                          |Net: vdd                                   
+                                           |  pfet_03v3/(1|3) = 19                     
+                                           |  pfet_03v3/4 = 32                         
+                                           |  nfet_03v3/(1|3) = 2                      
+                                           |                                           
+(no matching net)                          |Net: vl                                    
+                                           |  nfet_03v3/(1|3) = 2                      
+                                           |  nfet_03v3/2 = 1                          
+                                           |  pfet_03v3/(1|3) = 3                      
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: adex_a1_rpC                     |Circuit 2: adex_a1_rpC                     
+
+---------------------------------------------------------------------------------------
+Instance: p_w2_l4:XL_XP1/pfet_03v3:0       |Instance: pfet_03v3:XL_XP1                 
+  (1,3) = (104,8)                          |  (1,3) = (53,4)                           
+  2 = 8                                    |  2 = 4                                    
+  4 = 104                                  |  4 = 53                                   
+                                           |                                           
+(no matching instance)                     |Instance: pfet_03v3:XL_XP2                 
+                                           |  (1,3) = (53,6)                           
+                                           |  2 = 4                                    
+                                           |  4 = 53                                   
+                                           |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+
+Subcircuit pins:
+Circuit 1: adex_a1_rpC                     |Circuit 2: adex_a1_rpC                     
+-------------------------------------------|-------------------------------------------
+vss                                        |(no pin, node is XL.a)                     
+vsrc                                       |vsrc                                       
+vw                                         |vw                                         
+vm                                         |vm                                         
+hold                                       |hold                                       
+vbp_syn                                    |vbp_syn                                    
+stb                                        |stb                                        
+sta                                        |sta                                        
+sub1                                       |sub1                                       
+el                                         |el                                         
+vbn_ref                                    |vbn_ref                                    
+vreset                                     |vreset                                     
+vbp_w                                      |vbp_w                                      
+vbn_prb                                    |vbn_prb                                    
+en                                         |en                                         
+sel_adex                                   |sel_adex                                   
+abus                                       |abus                                       
+mreset                                     |mreset                                     
+sub0                                       |sub0                                       
+vbn_leak                                   |vbn_leak                                   
+vbp_st                                     |vbp_st                                     
+spk                                        |spk                                        
+(no pin, node is a_3224_9320#)             |vdd                                        
+(no pin, node is a_3224_9320#)             |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists for adex_a1_rpC and adex_a1_rpC altered to match.
+Device classes adex_a1_rpC and adex_a1_rpC are equivalent.
+
+Final result: Top level cell failed pin matching.

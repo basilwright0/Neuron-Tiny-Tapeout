@@ -1,0 +1,6 @@
+806 parasitic capacitors in adex_a1_rpC_pex.spice
+C(spk-vm) = 8.32 fF
+vm   total =  28.47 fF; largest: spk 8.32, vss 8.17, m1_2408_11796# 1.29, a_2884_11174# 1.11, a_3224_9320# 0.97, a_3858_1028# 0.80, vreset 0.68, vbn_leak 0.68, m1_2076_2330# 0.61, sta 0.59, a_6188_4760# 0.57, a_5992_12054# 0.43, vbp_
+vw   total =  13.45 fF; largest: vss 4.46, a_3224_9320# 1.14, vbp_syn 0.60, a_3764_10978# 0.51, m1_2076_2330# 0.49, vbp_st 0.46, mreset 0.46, m1_3170_9630# 0.45, a_5992_12054# 0.38, m1_3222_11052# 0.35, sub0 0.35, vbn_leak 0.34, a_55
+spk  total =  20.50 fF; largest: vm 8.32, vss 7.64, a_4652_12054# 1.31, a_6424_12054# 1.27, hold 0.50, m1_2408_11796# 0.39, a_3858_1028# 0.24, vbn_leak 0.13, sta 0.11, m1_4898_6350# 0.10, a_3224_9320# 0.09, stb 0.07, sub1 0.06, mrese
+vr   total =   0.00 fF; largest: 
