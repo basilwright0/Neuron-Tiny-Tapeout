@@ -1,0 +1,5 @@
+work/adex_l3/route_v1.log:   1247s   iter 16: pres=  33.27 conflicts=13 unrouted=0 ['XA
+work/adex_l3/route_v2.log:   1240s   iter  6: pres=   2.41 conflicts=28 unrouted=0 ['XA
+work/adex_l3/route_v3.log:   1260s   iter 11: pres=   3.72 conflicts=36 unrouted=0 ['XA
+work/adex_l3/route_v4.log:   1254s   iter 34: pres=1000.00 conflicts= 2 unrouted=0 ['vd
+work/adex_l3/route_v6.log:   1248s   iter 14: pres=  19.69 conflicts=14 unrouted=0 ['XA

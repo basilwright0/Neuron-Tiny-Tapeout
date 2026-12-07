@@ -1,0 +1,20 @@
+.include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ff
+.temp 85
+.option gmin=1e-15
+Vdd vdd 0 3.3
+Vg g 0 3.3
+.param vx=1.95
+Vr vr 0 {vx}
+XPC vr g vdd vdd pfet_03v3 W=1u L=0.28u
+Vn vn 0 {vx}
+XN vn 0 0 0 nfet_03v3 W=0.5u L=0.5u
+.control
+foreach v 1.5 1.95 2.5 3.0
+alterparam vx=$v
+reset
+op
+print i(Vr) i(Vn)
+end
+.endc
+.end

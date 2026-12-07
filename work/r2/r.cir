@@ -1,0 +1,17 @@
+.include /foss/pdks/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /foss/pdks/gf180mcuD/libs.tech/ngspice/sm141064.ngspice ff
+.temp 85
+.option gmin=1e-15 abstol=1e-17 reltol=1e-4 method=gear
+Vdd vdd 0 3.3
+Iref vdd vbn 3.375e-09
+XD vbn vbn 0 0 nfet_03v3 W=2u L=4u
+XPC vr spkb vdd vdd pfet_03v3 W=1u L=0.28u
+XNR vr vbn 0 0 nfet_03v3 W=2u L=4u
+XSW vm vr vrs 0 nfet_03v3 W=0.5u L=0.5u
+Vrs vrs 0 1.5
+Cm vm 0 200f
+Cr vr 0 50f
+Vsp spkb 0 PULSE(3.3 0 1u 1n 1n 50n 1)
+.tran 1n 0.00012100000000000001
+.meas tran tr WHEN v(vr)=1.95 FALL=1
+.end

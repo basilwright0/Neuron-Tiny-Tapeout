@@ -1,0 +1,7 @@
+#!/bin/bash
+cd "/mnt/c/Projects/Neuron TinyTapeout"
+until [ $(pgrep -fc "work/l3d1/job.sh") -lt 4 ]; do sleep 10; done
+L3=/work/sim/results/level3_d1
+for v in h1 h05; do
+/home/basil/.local/bin/millstone-heavy --project "Tiny Tapeout" -- nice -n 15 scripts/eda.sh "D1_OUT=$L3/trip_$v D1_TAG=_$v python3 sim/tb/speed/tb_d1_trip.py 100,1000,10000 typical:27,ss:0,ff:27 $L3/dendrite_$v.spice" > sim/results/level3_d1/trip_$v.log 2>&1
+done
