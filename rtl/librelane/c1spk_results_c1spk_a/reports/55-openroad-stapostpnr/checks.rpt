@@ -1,0 +1,676 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_ss_125C_3v00 Corner ===================================
+
+Startpoint: _707_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _722_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     2    0.034799    0.000000    0.000000    0.000000 ^ clk (in)
+                                                         clk (net)
+                      0.002424    0.000992    0.000992 ^ clkbuf_regs_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     1    0.006575    0.234078    0.523426    0.524417 ^ clkbuf_regs_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clk_regs (net)
+                      0.234078    0.000073    0.524490 ^ clkbuf_0_clk_regs/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     4    0.036015    0.514666    0.800293    1.324783 ^ clkbuf_0_clk_regs/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_0_clk_regs (net)
+                      0.514667    0.000721    1.325505 ^ clkbuf_2_1__f_clk_regs/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    13    0.068271    0.839855    1.085996    2.411501 ^ clkbuf_2_1__f_clk_regs/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_2_1__leaf_clk_regs (net)
+                      0.839855    0.001283    2.412784 ^ _707_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_2)
+     9    0.092254    2.109970    4.011858    6.424642 ^ _707_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_2)
+                                                         rstn (net)
+                      2.109970    0.001079    6.425721 ^ load_slew30/I (gf180mcu_fd_sc_mcu7t5v0__buf_4)
+    10    0.112291    1.289238    1.276858    7.702579 ^ load_slew30/Z (gf180mcu_fd_sc_mcu7t5v0__buf_4)
+                                                         net30 (net)
+                      1.289337    0.006281    7.708859 ^ load_slew28/I (gf180mcu_fd_sc_mcu7t5v0__buf_4)
+     9    0.092320    1.078624    1.105511    8.814371 ^ load_slew28/Z (gf180mcu_fd_sc_mcu7t5v0__buf_4)
+                                                         net28 (net)
+                      1.078655    0.003206    8.817577 ^ _722_/RN (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                              8.817577   data arrival time
+
+                                 25.000000   25.000000   clock clk (rise edge)
+                                  0.000000   25.000000   clock source latency
+     2    0.034799    0.000000    0.000000   25.000000 ^ clk (in)
+                                                         clk (net)
+                      0.002424    0.000991   25.000990 ^ clkbuf_regs_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     1    0.006575    0.234078    0.523427   25.524418 ^ clkbuf_regs_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clk_regs (net)
+                      0.234078    0.000073   25.524490 ^ clkbuf_0_clk_regs/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     4    0.036015    0.514666    0.800293   26.324783 ^ clkbuf_0_clk_regs/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_0_clk_regs (net)
+                      0.514667    0.000721   26.325504 ^ clkbuf_2_1__f_clk_regs/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    13    0.068271    0.839855    1.085995   27.411499 ^ clkbuf_2_1__f_clk_regs/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_2_1__leaf_clk_regs (net)
+                      0.839855    0.001112   27.412611 ^ _722_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                 -0.500000   26.912611   clock uncertainty
+                                  0.000000   26.912611   clock reconvergence pessimism
+                                  0.875647   27.788258   library recovery time
+                                             27.788258   data required time
+---------------------------------------------------------------------------------------------
+                                             27.788258   data required time
+                                             -8.817577   data arrival time
+---------------------------------------------------------------------------------------------
+                                             18.970682   slack (MET)
+
+
+Startpoint: _656_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _671_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     2    0.034799    0.000000    0.000000    0.000000 ^ clk (in)
+                                                         clk (net)
+                      0.002424    0.000992    0.000992 ^ clkbuf_regs_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     1    0.006575    0.234078    0.523426    0.524417 ^ clkbuf_regs_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clk_regs (net)
+                      0.234078    0.000073    0.524490 ^ clkbuf_0_clk_regs/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     4    0.036015    0.514666    0.800293    1.324783 ^ clkbuf_0_clk_regs/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_0_clk_regs (net)
+                      0.514666    0.000521    1.325304 ^ clkbuf_2_2__f_clk_regs/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    10    0.076266    0.921626    1.136166    2.461471 ^ clkbuf_2_2__f_clk_regs/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_2_2__leaf_clk_regs (net)
+                      0.921626    0.000762    2.462233 ^ _656_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+    17    0.131934    5.749354    6.012910    8.475142 ^ _656_/Q (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                                         u_lif.i[0] (net)
+                      5.749354    0.004861    8.480003 ^ _300_/I (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
+    11    0.080493    3.778175    3.315438   11.795442 v _300_/ZN (gf180mcu_fd_sc_mcu7t5v0__clkinv_1)
+                                                         _034_ (net)
+                      3.778175    0.002411   11.797853 v _486_/A1 (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+     7    0.051000    4.804204    3.922369   15.720222 ^ _486_/ZN (gf180mcu_fd_sc_mcu7t5v0__nor2_1)
+                                                         _155_ (net)
+                      4.804204    0.000412   15.720634 ^ _588_/A2 (gf180mcu_fd_sc_mcu7t5v0__oai211_1)
+     1    0.008959    1.642887    1.183338   16.903973 v _588_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai211_1)
+                                                         _241_ (net)
+                      1.642887    0.000211   16.904184 v _593_/B1 (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)
+     3    0.035121    5.625563    4.005633   20.909817 ^ _593_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)
+                                                         _246_ (net)
+                      5.625563    0.001990   20.911806 ^ _597_/A3 (gf180mcu_fd_sc_mcu7t5v0__xor3_1)
+     3    0.023916    2.672005    2.230754   23.142561 ^ _597_/Z (gf180mcu_fd_sc_mcu7t5v0__xor3_1)
+                                                         _250_ (net)
+                      2.672005    0.000819   23.143379 ^ _600_/B1 (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)
+     1    0.006195    1.625182    1.066718   24.210098 v _600_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_1)
+                                                         _253_ (net)
+                      1.625182    0.000131   24.210230 v _603_/A2 (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+     1    0.003644    2.194064    1.428100   25.638330 ^ _603_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai31_1)
+                                                         _024_ (net)
+                      2.194064    0.000036   25.638365 ^ _671_/D (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                             25.638365   data arrival time
+
+                                 25.000000   25.000000   clock clk (rise edge)
+                                  0.000000   25.000000   clock source latency
+     2    0.034799    0.000000    0.000000   25.000000 ^ clk (in)
+                                                         clk (net)
+                      0.002424    0.000991   25.000990 ^ clkbuf_regs_0_clk/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     1    0.006575    0.234078    0.523427   25.524418 ^ clkbuf_regs_0_clk/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clk_regs (net)
+                      0.234078    0.000073   25.524490 ^ clkbuf_0_clk_regs/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     4    0.036015    0.514666    0.800293   26.324783 ^ clkbuf_0_clk_regs/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_0_clk_regs (net)
+                      0.514666    0.000657   26.325439 ^ clkbuf_2_0__f_clk_regs/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+    10    0.068882    0.846252    1.090079   27.415520 ^ clkbuf_2_0__f_clk_regs/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_2_0__leaf_clk_regs (net)
+                      0.846252    0.000698   27.416218 ^ _671_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffrnq_1)
+                                 -0.500000   26.916218   clock uncertainty
+                                  0.000000   26.916218   clock reconvergence pessimism
+                                 -1.117384   25.798834   library setup time
+                                             25.798834   data required time
+---------------------------------------------------------------------------------------------
+                                             25.798834   data required time
+                                            -25.638365   data arrival time
+---------------------------------------------------------------------------------------------
+                                              0.160469   slack (MET)
+
+
+Startpoint: _708_ (rising edge-triggered flip-flop clocked by sck)
+Endpoint: _709_ (rising edge-triggered flip-flop clocked by sck)
+Path Group: sck
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock sck (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.019227    0.000000    0.000000    0.000000 ^ ui_in[0] (in)
+                                                         ui_in[0] (net)
+                      0.001329    0.000544    0.000544 ^ clkbuf_0_ui_in[0]/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     2    0.014988    0.316628    0.591214    0.591758 ^ clkbuf_0_ui_in[0]/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_0_ui_in[0] (net)
+                      0.316628    0.000133    0.591891 ^ clkbuf_1_1__f_ui_in[0]/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     7    0.052296    0.676211    0.931535    1.523427 ^ clkbuf_1_1__f_ui_in[0]/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_1_1__leaf_ui_in[0] (net)
+                      0.676212    0.001333    1.524759 ^ _708_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+    23    0.195601    8.404510    6.996377    8.521137 ^ _708_/Q (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                                         f_data[0] (net)
+                      8.404510    0.006637    8.527774 ^ _709_/D (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                              8.527774   data arrival time
+
+                                 50.000000   50.000000   clock sck (rise edge)
+                                  0.000000   50.000000   clock source latency
+     1    0.019227    0.000000    0.000000   50.000000 ^ ui_in[0] (in)
+                                                         ui_in[0] (net)
+                      0.001329    0.000544   50.000542 ^ clkbuf_0_ui_in[0]/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     2    0.014988    0.316628    0.591214   50.591755 ^ clkbuf_0_ui_in[0]/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_0_ui_in[0] (net)
+                      0.316628    0.000135   50.591892 ^ clkbuf_1_1__f_ui_in[0]/I (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+     7    0.052296    0.676211    0.931532   51.523422 ^ clkbuf_1_1__f_ui_in[0]/Z (gf180mcu_fd_sc_mcu7t5v0__clkbuf_4)
+                                                         clknet_1_1__leaf_ui_in[0] (net)
+                      0.676212    0.001172   51.524597 ^ _709_/CLK (gf180mcu_fd_sc_mcu7t5v0__dffq_1)
+                                 -0.500000   51.024597   clock uncertainty
+                                  0.000000   51.024597   clock reconvergence pessimism
+                                 -0.669044   50.355553   library setup time
+                                             50.355553   data required time
+---------------------------------------------------------------------------------------------
+                                             50.355553   data required time
+                                             -8.527774   data arrival time
+---------------------------------------------------------------------------------------------
+                                             41.827778   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_ss_125C_3v00 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_ss_125C_3v00 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 13 unannotated drivers.
+ uio_in[0]
+ uio_in[1]
+ uio_in[2]
+ uio_in[3]
+ uio_in[4]
+ uio_in[5]
+ uio_in[6]
+ uio_in[7]
+ clkload0/ZN
+ clkload1/Z
+ clkload2/ZN
+ clkload3/Z
+ clkload4/Z
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 155 unclocked register/latch pins.
+  _702_/CLK
+  g_reg[10].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[10].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[10].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[10].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[10].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[10].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[10].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[10].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[11].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[11].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[11].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[11].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[11].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[11].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[11].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[11].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[12].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[12].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[12].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[12].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[12].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[12].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[12].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[12].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[13].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[13].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[13].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[13].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[13].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[13].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[13].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[13].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[14].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[14].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[14].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[14].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[14].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[14].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[14].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[14].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[15].g_bit[0].genblk1.g_l.g_c.u_l/E
+  g_reg[15].g_bit[1].genblk1.g_l.g_c.u_l/E
+  g_reg[15].g_bit[2].genblk1.g_l.g_c.u_l/E
+  g_reg[15].g_bit[3].genblk1.g_l.g_c.u_l/E
+  g_reg[16].g_bit[0].genblk1.g_l.g_c.u_l/E
+  g_reg[16].g_bit[1].genblk1.g_l.g_c.u_l/E
+  g_reg[16].g_bit[2].genblk1.g_l.g_c.u_l/E
+  g_reg[16].g_bit[3].genblk1.g_l.g_c.u_l/E
+  g_reg[16].g_bit[4].genblk1.g_l.g_c.u_l/E
+  g_reg[16].g_bit[5].genblk1.g_l.g_c.u_l/E
+  g_reg[16].g_bit[6].genblk1.g_l.g_c.u_l/E
+  g_reg[16].g_bit[7].genblk1.g_l.g_c.u_l/E
+  g_reg[17].g_bit[0].genblk1.g_l.g_c.u_l/E
+  g_reg[17].g_bit[1].genblk1.g_l.g_c.u_l/E
+  g_reg[17].g_bit[2].genblk1.g_l.g_c.u_l/E
+  g_reg[17].g_bit[3].genblk1.g_l.g_c.u_l/E
+  g_reg[17].g_bit[4].genblk1.g_l.g_c.u_l/E
+  g_reg[17].g_bit[5].genblk1.g_l.g_c.u_l/E
+  g_reg[17].g_bit[6].genblk1.g_l.g_c.u_l/E
+  g_reg[17].g_bit[7].genblk1.g_l.g_c.u_l/E
+  g_reg[18].g_bit[0].genblk1.g_l.g_c.u_l/E
+  g_reg[18].g_bit[1].genblk1.g_l.g_c.u_l/E
+  g_reg[18].g_bit[2].genblk1.g_l.g_c.u_l/E
+  g_reg[18].g_bit[3].genblk1.g_l.g_c.u_l/E
+  g_reg[18].g_bit[4].genblk1.g_l.g_c.u_l/E
+  g_reg[18].g_bit[5].genblk1.g_l.g_c.u_l/E
+  g_reg[18].g_bit[6].genblk1.g_l.g_c.u_l/E
+  g_reg[18].g_bit[7].genblk1.g_l.g_c.u_l/E
+  g_reg[19].g_bit[0].genblk1.g_l.g_c.u_l/E
+  g_reg[19].g_bit[1].genblk1.g_l.g_c.u_l/E
+  g_reg[19].g_bit[2].genblk1.g_l.g_c.u_l/E
+  g_reg[19].g_bit[3].genblk1.g_l.g_c.u_l/E
+  g_reg[22].g_bit[0].genblk1.g_l.g_c.u_l/E
+  g_reg[22].g_bit[1].genblk1.g_l.g_c.u_l/E
+  g_reg[22].g_bit[2].genblk1.g_l.g_c.u_l/E
+  g_reg[22].g_bit[3].genblk1.g_l.g_c.u_l/E
+  g_reg[22].g_bit[4].genblk1.g_l.g_c.u_l/E
+  g_reg[22].g_bit[5].genblk1.g_l.g_c.u_l/E
+  g_reg[22].g_bit[6].genblk1.g_l.g_c.u_l/E
+  g_reg[22].g_bit[7].genblk1.g_l.g_c.u_l/E
+  g_reg[23].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[6].g_bit[0].genblk1.g_l.g_c.u_l/E
+  g_reg[6].g_bit[1].genblk1.g_l.g_c.u_l/E
+  g_reg[6].g_bit[2].genblk1.g_l.g_c.u_l/E
+  g_reg[6].g_bit[3].genblk1.g_l.g_c.u_l/E
+  g_reg[6].g_bit[4].genblk1.g_l.g_c.u_l/E
+  g_reg[6].g_bit[5].genblk1.g_l.g_c.u_l/E
+  g_reg[6].g_bit[7].genblk1.g_l.g_c.u_l/E
+  g_reg[7].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[7].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[7].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[7].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[7].g_bit[4].genblk1.g_l.genblk1.g_p.u_l/E
+  g_reg[7].g_bit[5].genblk1.g_l.genblk1.g_p.u_l/E
+  g_reg[7].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[7].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[8].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[8].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[8].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[8].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[8].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[8].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[8].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[9].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[9].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/E
+  g_reg[9].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/E
+  l_bias_en/E
+  l_i0_b0/E
+  l_i0_b1/E
+  l_i0_b2/E
+  l_i0_b3/E
+  l_i0_b4/E
+  l_i1_b0/E
+  l_i1_b1/E
+  l_i1_b2/E
+  l_i1_b3/E
+  l_i1_b4/E
+  l_i2_b0/E
+  l_i2_b1/E
+  l_i2_b2/E
+  l_i2_b3/E
+  l_i2_b4/E
+  l_i3_b0/E
+  l_i3_b1/E
+  l_i3_b2/E
+  l_i3_b3/E
+  l_i3_b4/E
+  l_i4_b0/E
+  l_i4_b1/E
+  l_i4_b2/E
+  l_i4_b3/E
+  l_i4_b4/E
+  l_ib_x2/E
+  l_r0_b0/E
+  l_r0_b1/E
+  l_r0_b2/E
+  l_r0_b3/E
+  l_r0_b4/E
+  l_r1_b0/E
+  l_r1_b1/E
+  l_r1_b2/E
+  l_r1_b3/E
+  l_r1_b4/E
+  l_r2_b0/E
+  l_r2_b1/E
+  l_r2_b2/E
+  l_r2_b3/E
+  l_r2_b4/E
+  l_v0_c0/E
+  l_v0_c1/E
+  l_v0_c2/E
+  l_v0_c3/E
+  l_v0_c4/E
+  l_v0_c5/E
+Warning: There are 294 unconstrained endpoints.
+  bias_en
+  cfg_out[0]
+  cfg_out[10]
+  cfg_out[15]
+  cfg_out[16]
+  cfg_out[17]
+  cfg_out[18]
+  cfg_out[19]
+  cfg_out[1]
+  cfg_out[20]
+  cfg_out[21]
+  cfg_out[22]
+  cfg_out[23]
+  cfg_out[24]
+  cfg_out[25]
+  cfg_out[26]
+  cfg_out[27]
+  cfg_out[28]
+  cfg_out[29]
+  cfg_out[2]
+  cfg_out[30]
+  cfg_out[31]
+  cfg_out[32]
+  cfg_out[33]
+  cfg_out[34]
+  cfg_out[35]
+  cfg_out[36]
+  cfg_out[37]
+  cfg_out[38]
+  cfg_out[39]
+  cfg_out[3]
+  cfg_out[40]
+  cfg_out[41]
+  cfg_out[42]
+  cfg_out[4]
+  cfg_out[5]
+  cfg_out[63]
+  cfg_out[64]
+  cfg_out[65]
+  cfg_out[66]
+  cfg_out[67]
+  cfg_out[68]
+  cfg_out[69]
+  cfg_out[6]
+  cfg_out[70]
+  cfg_out[7]
+  cfg_out[8]
+  cfg_out[9]
+  i0_b0
+  i0_b1
+  i0_b2
+  i0_b3
+  i0_b4
+  i1_b0
+  i1_b1
+  i1_b2
+  i1_b3
+  i1_b4
+  i2_b0
+  i2_b1
+  i2_b2
+  i2_b3
+  i2_b4
+  i3_b0
+  i3_b1
+  i3_b2
+  i3_b3
+  i3_b4
+  i4_b0
+  i4_b1
+  i4_b2
+  i4_b3
+  i4_b4
+  ib_x2
+  probe_en_c4
+  probe_en_c[0]
+  probe_en_c[1]
+  probe_en_c[2]
+  probe_en_c[3]
+  probe_rsel[0]
+  probe_rsel[1]
+  probe_rsel[2]
+  probe_rsel[3]
+  probe_sel_adex
+  probe_sel_bay[0]
+  probe_sel_bay[1]
+  probe_sel_bay[2]
+  probe_sel_d1
+  probe_sub
+  probe_sub_b
+  probe_sub_raw[0]
+  probe_sub_raw[1]
+  r0_b0
+  r0_b1
+  r0_b2
+  r0_b3
+  r0_b4
+  r1_b0
+  r1_b1
+  r1_b2
+  r1_b3
+  r1_b4
+  r2_b0
+  r2_b1
+  r2_b2
+  r2_b3
+  r2_b4
+  rt_out[0]
+  rt_out[1]
+  rt_out[2]
+  rt_out[3]
+  ua0_int
+  ua0_s0
+  ua0_s1
+  ua0_stim
+  uio_out[0]
+  uio_out[1]
+  uio_out[2]
+  uio_out[3]
+  uio_out[4]
+  uio_out[5]
+  uo_out[0]
+  uo_out[1]
+  uo_out[2]
+  uo_out[3]
+  uo_out[4]
+  uo_out[5]
+  uo_out[6]
+  uo_out[7]
+  v0_c0
+  v0_c1
+  v0_c2
+  v0_c3
+  v0_c4
+  v0_c5
+  _699_/D
+  _702_/D
+  _703_/D
+  _708_/D
+  _721_/D
+  g_reg[10].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[10].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[10].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[10].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[10].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[10].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[10].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[10].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[11].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[11].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[11].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[11].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[11].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[11].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[11].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[11].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[12].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[12].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[12].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[12].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[12].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[12].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[12].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[12].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[13].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[13].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[13].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[13].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[13].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[13].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[13].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[13].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[14].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[14].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[14].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[14].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[14].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[14].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[14].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[14].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[15].g_bit[0].genblk1.g_l.g_c.u_l/D
+  g_reg[15].g_bit[1].genblk1.g_l.g_c.u_l/D
+  g_reg[15].g_bit[2].genblk1.g_l.g_c.u_l/D
+  g_reg[15].g_bit[3].genblk1.g_l.g_c.u_l/D
+  g_reg[16].g_bit[0].genblk1.g_l.g_c.u_l/D
+  g_reg[16].g_bit[1].genblk1.g_l.g_c.u_l/D
+  g_reg[16].g_bit[2].genblk1.g_l.g_c.u_l/D
+  g_reg[16].g_bit[3].genblk1.g_l.g_c.u_l/D
+  g_reg[16].g_bit[4].genblk1.g_l.g_c.u_l/D
+  g_reg[16].g_bit[5].genblk1.g_l.g_c.u_l/D
+  g_reg[16].g_bit[6].genblk1.g_l.g_c.u_l/D
+  g_reg[16].g_bit[7].genblk1.g_l.g_c.u_l/D
+  g_reg[17].g_bit[0].genblk1.g_l.g_c.u_l/D
+  g_reg[17].g_bit[1].genblk1.g_l.g_c.u_l/D
+  g_reg[17].g_bit[2].genblk1.g_l.g_c.u_l/D
+  g_reg[17].g_bit[3].genblk1.g_l.g_c.u_l/D
+  g_reg[17].g_bit[4].genblk1.g_l.g_c.u_l/D
+  g_reg[17].g_bit[5].genblk1.g_l.g_c.u_l/D
+  g_reg[17].g_bit[6].genblk1.g_l.g_c.u_l/D
+  g_reg[17].g_bit[7].genblk1.g_l.g_c.u_l/D
+  g_reg[18].g_bit[0].genblk1.g_l.g_c.u_l/D
+  g_reg[18].g_bit[1].genblk1.g_l.g_c.u_l/D
+  g_reg[18].g_bit[2].genblk1.g_l.g_c.u_l/D
+  g_reg[18].g_bit[3].genblk1.g_l.g_c.u_l/D
+  g_reg[18].g_bit[4].genblk1.g_l.g_c.u_l/D
+  g_reg[18].g_bit[5].genblk1.g_l.g_c.u_l/D
+  g_reg[18].g_bit[6].genblk1.g_l.g_c.u_l/D
+  g_reg[18].g_bit[7].genblk1.g_l.g_c.u_l/D
+  g_reg[19].g_bit[0].genblk1.g_l.g_c.u_l/D
+  g_reg[19].g_bit[1].genblk1.g_l.g_c.u_l/D
+  g_reg[19].g_bit[2].genblk1.g_l.g_c.u_l/D
+  g_reg[19].g_bit[3].genblk1.g_l.g_c.u_l/D
+  g_reg[22].g_bit[0].genblk1.g_l.g_c.u_l/D
+  g_reg[22].g_bit[1].genblk1.g_l.g_c.u_l/D
+  g_reg[22].g_bit[2].genblk1.g_l.g_c.u_l/D
+  g_reg[22].g_bit[3].genblk1.g_l.g_c.u_l/D
+  g_reg[22].g_bit[4].genblk1.g_l.g_c.u_l/D
+  g_reg[22].g_bit[5].genblk1.g_l.g_c.u_l/D
+  g_reg[22].g_bit[6].genblk1.g_l.g_c.u_l/D
+  g_reg[22].g_bit[7].genblk1.g_l.g_c.u_l/D
+  g_reg[23].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[6].g_bit[0].genblk1.g_l.g_c.u_l/D
+  g_reg[6].g_bit[1].genblk1.g_l.g_c.u_l/D
+  g_reg[6].g_bit[2].genblk1.g_l.g_c.u_l/D
+  g_reg[6].g_bit[3].genblk1.g_l.g_c.u_l/D
+  g_reg[6].g_bit[4].genblk1.g_l.g_c.u_l/D
+  g_reg[6].g_bit[5].genblk1.g_l.g_c.u_l/D
+  g_reg[6].g_bit[7].genblk1.g_l.g_c.u_l/D
+  g_reg[7].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[7].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[7].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[7].g_bit[3].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[7].g_bit[4].genblk1.g_l.genblk1.g_p.u_l/D
+  g_reg[7].g_bit[5].genblk1.g_l.genblk1.g_p.u_l/D
+  g_reg[7].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[7].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[8].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[8].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[8].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[8].g_bit[4].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[8].g_bit[5].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[8].g_bit[6].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[8].g_bit[7].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[9].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[9].g_bit[1].genblk1.g_l.genblk1.g_d.u_l/D
+  g_reg[9].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/D
+  l_bias_en/D
+  l_i0_b0/D
+  l_i0_b1/D
+  l_i0_b2/D
+  l_i0_b3/D
+  l_i0_b4/D
+  l_i1_b0/D
+  l_i1_b1/D
+  l_i1_b2/D
+  l_i1_b3/D
+  l_i1_b4/D
+  l_i2_b0/D
+  l_i2_b1/D
+  l_i2_b2/D
+  l_i2_b3/D
+  l_i2_b4/D
+  l_i3_b0/D
+  l_i3_b1/D
+  l_i3_b2/D
+  l_i3_b3/D
+  l_i3_b4/D
+  l_i4_b0/D
+  l_i4_b1/D
+  l_i4_b2/D
+  l_i4_b3/D
+  l_i4_b4/D
+  l_ib_x2/D
+  l_r0_b0/D
+  l_r0_b1/D
+  l_r0_b2/D
+  l_r0_b3/D
+  l_r0_b4/D
+  l_r1_b0/D
+  l_r1_b1/D
+  l_r1_b2/D
+  l_r1_b3/D
+  l_r1_b4/D
+  l_r2_b0/D
+  l_r2_b1/D
+  l_r2_b2/D
+  l_r2_b3/D
+  l_r2_b4/D
+  l_v0_c0/D
+  l_v0_c1/D
+  l_v0_c2/D
+  l_v0_c3/D
+  l_v0_c4/D
+  l_v0_c5/D

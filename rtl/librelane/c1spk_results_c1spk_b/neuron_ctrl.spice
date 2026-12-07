@@ -1,0 +1,1733 @@
+* NGSPICE file created from neuron_ctrl.ext - technology: gf180mcuD
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__fillcap_4 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__fillcap_4 VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__fill_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__fill_1 VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__fillcap_16 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__fillcap_16 VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__aoi22_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__aoi22_1 A1 A2 B1 B2 ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__nor2_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__nor2_1 A1 A2 ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__nand3_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__nand3_1 A1 A2 A3 ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__filltie abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__filltie VDD VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__nand2_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__nand2_1 A1 A2 ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__or2_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__or2_1 A1 A2 Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__clkinv_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__clkinv_1 I ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__fill_2 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__fill_2 VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__latrnq_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__latrnq_1 D E RN Q VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__dffrnq_1 D RN CLK Q VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__dlyc_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__dlyc_1 I Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__tiel abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__tiel ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__tieh abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__tieh Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__dffq_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__dffq_1 D CLK Q VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__aoi211_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__aoi211_1 A1 A2 B C ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__fillcap_8 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__fillcap_8 VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__aoi21_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__aoi21_1 A1 A2 B ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__and2_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__and2_1 A1 A2 Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__endcap abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__endcap VDD VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__clkbuf_4 I Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__aoi221_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__aoi221_1 A1 A2 B1 B2 C ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__oai211_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__oai211_1 A1 A2 B C ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__nor3_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__nor3_1 A1 A2 A3 ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__oai21_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__oai21_1 A1 A2 B ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__inv_3 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__inv_3 I ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__mux2_2 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__mux2_2 I0 I1 S Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__inv_4 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__inv_4 I ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__oai22_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__oai22_1 A1 A2 B1 B2 ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__oai221_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__oai221_1 A1 A2 B1 B2 C ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__buf_4 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__buf_4 I Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__clkbuf_2 I Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__nand4_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__nand4_1 A1 A2 A3 A4 ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__xor2_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__xor2_1 A1 A2 Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__oai32_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__oai32_1 A1 A2 A3 B1 B2 ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__nor4_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__nor4_1 A1 A2 A3 A4 ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__buf_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__buf_1 I Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__buf_8 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__buf_8 I Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__oai31_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__oai31_1 A1 A2 A3 B ZN VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__dffsnq_1 D SETN CLK Q VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__fillcap_32 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__fillcap_32 VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__or3_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__or3_1 A1 A2 A3 Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__dffrnq_2 D RN CLK Q VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__and3_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__and3_1 A1 A2 A3 Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__icgtp_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__icgtp_1 CLK E TE Q VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__or4_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__or4_1 A1 A2 A3 A4 Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__xor3_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__xor3_1 A1 A2 A3 Z VDD VNW VPW VSS
+.ends
+
+* Black-box entry subcircuit for gf180mcu_fd_sc_mcu7t5v0__xnor2_1 abstract view
+.subckt gf180mcu_fd_sc_mcu7t5v0__xnor2_1 A1 A2 ZN VDD VNW VPW VSS
+.ends
+
+.subckt neuron_ctrl VDD VSS bias_en cfg_out[0] cfg_out[10] cfg_out[11] cfg_out[12]
++ cfg_out[13] cfg_out[14] cfg_out[15] cfg_out[16] cfg_out[17] cfg_out[18] cfg_out[19]
++ cfg_out[1] cfg_out[20] cfg_out[21] cfg_out[22] cfg_out[23] cfg_out[24] cfg_out[25]
++ cfg_out[26] cfg_out[27] cfg_out[28] cfg_out[29] cfg_out[2] cfg_out[30] cfg_out[31]
++ cfg_out[32] cfg_out[33] cfg_out[34] cfg_out[35] cfg_out[36] cfg_out[37] cfg_out[38]
++ cfg_out[39] cfg_out[3] cfg_out[40] cfg_out[41] cfg_out[42] cfg_out[43] cfg_out[44]
++ cfg_out[45] cfg_out[46] cfg_out[47] cfg_out[48] cfg_out[49] cfg_out[4] cfg_out[50]
++ cfg_out[51] cfg_out[52] cfg_out[53] cfg_out[54] cfg_out[55] cfg_out[56] cfg_out[57]
++ cfg_out[58] cfg_out[59] cfg_out[5] cfg_out[60] cfg_out[61] cfg_out[62] cfg_out[63]
++ cfg_out[64] cfg_out[65] cfg_out[66] cfg_out[67] cfg_out[68] cfg_out[69] cfg_out[6]
++ cfg_out[70] cfg_out[7] cfg_out[8] cfg_out[9] clk i0_b0 i0_b1 i0_b2 i0_b3 i0_b4 i1_b0
++ i1_b1 i1_b2 i1_b3 i1_b4 i2_b0 i2_b1 i2_b2 i2_b3 i2_b4 i3_b0 i3_b1 i3_b2 i3_b3 i3_b4
++ i4_b0 i4_b1 i4_b2 i4_b3 i4_b4 ib_x2 probe_en_c4 probe_en_c[0] probe_en_c[1] probe_en_c[2]
++ probe_en_c[3] probe_rsel[0] probe_rsel[1] probe_rsel[2] probe_rsel[3] probe_sel_adex
++ probe_sel_bay[0] probe_sel_bay[1] probe_sel_bay[2] probe_sel_d1 probe_sub probe_sub_b
++ probe_sub_raw[0] probe_sub_raw[1] r0_b0 r0_b1 r0_b2 r0_b3 r0_b4 r1_b0 r1_b1 r1_b2
++ r1_b3 r1_b4 r2_b0 r2_b1 r2_b2 r2_b3 r2_b4 rst_n rt_out[0] rt_out[1] rt_out[2] rt_out[3]
++ spk_in[0] spk_in[10] spk_in[11] spk_in[12] spk_in[13] spk_in[14] spk_in[15] spk_in[16]
++ spk_in[17] spk_in[18] spk_in[19] spk_in[1] spk_in[20] spk_in[21] spk_in[22] spk_in[23]
++ spk_in[2] spk_in[3] spk_in[4] spk_in[5] spk_in[6] spk_in[7] spk_in[8] spk_in[9]
++ ua0_int ua0_s0 ua0_s1 ua0_stim ui_in[0] ui_in[1] ui_in[2] ui_in[3] ui_in[4] ui_in[5]
++ ui_in[6] ui_in[7] uio_in[0] uio_in[1] uio_in[2] uio_in[3] uio_in[4] uio_in[5] uio_in[6]
++ uio_in[7] uio_oe[0] uio_oe[1] uio_oe[2] uio_oe[3] uio_oe[4] uio_oe[5] uio_oe[6]
++ uio_oe[7] uio_out[0] uio_out[1] uio_out[2] uio_out[3] uio_out[4] uio_out[5] uio_out[6]
++ uio_out[7] uo_out[0] uo_out[1] uo_out[2] uo_out[3] uo_out[4] uo_out[5] uo_out[6]
++ uo_out[7] v0_c0 v0_c1 v0_c2 v0_c3 v0_c4 v0_c5
+XFILLER_22_177 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_13_144 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_13_199 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_26_30 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_26_96 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_36_247 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+X_363_ probe_sub_raw[1] probe_sub _376_/B2 _363_/B2 _404_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+X_432_ _440_/A2 _430_/Z _432_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_501_ _500_/B _501_/A2 _501_/A3 _625_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+XFILLER_27_203 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_8_170 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_20_164 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_346_ _659_/Q _658_/Q _645_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_415_ _415_/A1 _414_/Z _415_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+XTAP_TAPCELL_ROW_11_131 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_34_223 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_21_209 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_329_ _705_/Q _531_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_20_242 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xg_reg\[8\].g_bit\[1\].genblk1.g_l.genblk1.g_d.u_l _710_/D _434_/ZN rst_n _353_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_11_220 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_680_ _680_/D _695_/RN _696_/CLK _680_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_20_54 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_28_172 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_28_194 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_29_96 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xhold52 _691_/Q _690_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_10 cfg_out[44] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_21 cfg_out[55] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_32 uio_oe[2] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tieh
+Xhold41 _690_/Q _689_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+X_663_ _663_/D wire2/I _698_/CLK _663_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_594_ _677_/Q _597_/A3 _632_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_19_172 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_25_164 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_18_159 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_715_ _715_/D _715_/CLK _716_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_646_ _646_/A1 _646_/A2 _647_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_577_ _327_/I _631_/C _577_/B _577_/C _578_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+XFILLER_26_53 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_362_ _362_/A1 _404_/A2 _371_/B _363_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_431_ _439_/A2 _430_/Z _431_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_500_ _501_/A2 _501_/A3 _500_/B _625_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XTAP_TAPCELL_ROW_14_140 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_6_108 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_629_ _629_/A1 _629_/A2 _629_/B1 _629_/B2 _676_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+XFILLER_10_104 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_12_33 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_20_165 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_37_232 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_32_240 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+X_345_ _659_/Q _658_/Q _653_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+X_414_ _719_/D _720_/D _414_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+XFILLER_32_273 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_12_Right_12 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_21_Right_21 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_2_177 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_3_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_30_Right_30 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_328_ _672_/Q _607_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_36_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_18_54 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_34_53 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XPHY_EDGE_ROW_8_Left_48 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xg_reg\[11\].g_bit\[2\].genblk1.g_l.genblk1.g_d.u_l _711_/D _431_/ZN rst_n _496_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_38_107 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xhold53 _703_/Q _704_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_11 cfg_out[45] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_22 cfg_out[56] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_33 uio_oe[3] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tieh
+Xhold42 _693_/Q _692_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+X_662_ _662_/D wire2/Z _698_/CLK _662_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_6_24 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xclkbuf_1_1__f_u_lif.d_clk clkbuf_0_u_lif.d_clk/Z _688_/CLK VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+X_593_ _593_/A1 _593_/A2 _593_/B1 _593_/B2 _593_/C _597_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+XPHY_EDGE_ROW_6_Right_6 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_31_43 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_31_76 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_714_ _714_/D _720_/CLK _715_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_645_ _656_/Q _645_/A2 _645_/B _657_/Q _646_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai211_1
+X_576_ _576_/A1 _576_/A2 _577_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xg_reg\[15\].g_bit\[1\].genblk1.g_l.g_c.u_l _710_/D _423_/ZN rst_n cfg_out[8] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_26_65 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_37_Left_77 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_361_ _306_/I _373_/B _404_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_430_ _719_/D _430_/A2 _430_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+Xg_reg\[10\].g_bit\[5\].genblk1.g_l.genblk1.g_d.u_l _714_/D _432_/ZN rst_n _611_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XTAP_TAPCELL_ROW_14_141 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_6_109 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_559_ _496_/B _631_/C _577_/B _559_/C _560_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+X_628_ _479_/C _629_/A2 _628_/A3 _629_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+XFILLER_12_45 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_20_166 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_37_233 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_38_6 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_5_142 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_344_ _723_/Q _723_/D _631_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_413_ _438_/A1 _415_/A1 _417_/A1 _413_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+XFILLER_32_263 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_23_66 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_2_123 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_20_244 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_24_Left_64 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_0_80 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_327_ _327_/I _490_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_6_281 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_29_119 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_28_174 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_28_196 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_29_32 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+Xneuron_ctrl_12 cfg_out[46] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_23 cfg_out[57] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_34 uio_oe[4] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tieh
+Xhold43 _683_/Q _682_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+X_661_ _661_/D wire2/Z _698_/CLK _661_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_592_ _524_/C _678_/Q _593_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+Xg_reg\[6\].g_bit\[2\].genblk1.g_l.g_c.u_l _711_/D _436_/ZN rst_n cfg_out[2] VDD VDD
++ VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_0_210 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_16_111 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_11_Left_51 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_575_ _575_/A1 _444_/Z _622_/C _576_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xl_r0_b0 _710_/D _439_/ZN rst_n r0_b0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_713_ _713_/D _715_/CLK _714_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_644_ _644_/A1 _644_/A2 _646_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_11_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_39_236 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_39_269 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_13_114 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_26_22 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_360_ _407_/A1 _406_/A2 _362_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XTAP_TAPCELL_ROW_14_142 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_489_ _657_/Q _645_/B _643_/B1 _572_/A1 _489_/C _492_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+X_558_ _558_/A1 _558_/A2 _559_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_627_ _629_/A1 _627_/A2 _627_/B _628_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_35_272 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_20_167 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_37_234 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_37_76 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_343_ _723_/Q _723_/D _622_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+X_412_ _428_/A1 _718_/D _417_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+Xg_reg\[16\].g_bit\[2\].genblk1.g_l.g_c.u_l _711_/D _419_/ZN rst_n cfg_out[17] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[22\].g_bit\[3\].genblk1.g_l.g_c.u_l _712_/D _413_/ZN rst_n cfg_out[66] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_23_34 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_0_81 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_326_ _326_/I _490_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xg_reg\[14\].g_bit\[0\].genblk1.g_l.genblk1.g_d.u_l _709_/D _425_/ZN rst_n _588_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_38_109 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_309_ _371_/B _372_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_20_24 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_20_79 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_29_66 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_6_26 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xhold44 _692_/Q _691_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_13 cfg_out[47] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_24 cfg_out[58] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_35 uio_oe[5] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tieh
+X_660_ _660_/D wire2/Z _698_/CLK _660_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_591_ _591_/A1 _591_/A2 _641_/B _593_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_19_164 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_15_24 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_25_123 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xl_r0_b1 _711_/D _439_/ZN rst_n r0_b1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_712_ _712_/D _715_/CLK _713_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_574_ _671_/Q _600_/A2 _576_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_643_ _657_/Q _645_/B _643_/B1 _643_/B2 _643_/C _647_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+XFILLER_26_34 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_38_281 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xg_reg\[13\].g_bit\[3\].genblk1.g_l.genblk1.g_d.u_l _712_/D _427_/ZN rst_n _562_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XTAP_TAPCELL_ROW_14_143 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_23_176 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_488_ _657_/Q _645_/B _588_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_557_ _557_/A1 _444_/Z _622_/C _558_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_626_ _681_/Q _500_/B _698_/Q _627_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+XFILLER_27_207 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_37_235 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_18_207 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_342_ _702_/Q _702_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_411_ _416_/A1 _438_/A1 _415_/A1 _411_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+Xg_reg\[6\].g_bit\[7\].genblk1.g_l.g_c.u_l _716_/D _436_/ZN rst_n cfg_out[6] VDD VDD
++ VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_32_232 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_609_ _694_/Q _452_/Z _621_/B _610_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_2_169 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_1_180 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_0_82 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_31_208 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_325_ _325_/I _572_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xg_reg\[17\].g_bit\[3\].genblk1.g_l.g_c.u_l _712_/D _418_/ZN rst_n cfg_out[26] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_20_202 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xg_reg\[12\].g_bit\[6\].genblk1.g_l.genblk1.g_d.u_l _715_/D _429_/ZN rst_n _645_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_1_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xg_reg\[16\].g_bit\[7\].genblk1.g_l.g_c.u_l _716_/D _419_/ZN rst_n cfg_out[22] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xclkload0 _725_/CLK clkload0/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__inv_3
+XFILLER_34_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_308_ _385_/B _407_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xhold45 _699_/Q _700_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_14 cfg_out[48] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_25 cfg_out[59] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_36 uio_oe[6] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tieh
+X_590_ _656_/Q _590_/A2 _653_/C _590_/C _591_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+XFILLER_19_132 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_19_154 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_19_198 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_34_168 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_0_212 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_25_168 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xl_r0_b2 _712_/D _439_/ZN rst_n r0_b2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XPHY_EDGE_ROW_19_Right_19 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_28_Right_28 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_573_ _573_/I0 _669_/Q _577_/B _669_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_711_ _711_/D _715_/CLK _712_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_642_ _656_/Q _645_/B _642_/B _643_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_39_249 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XPHY_EDGE_ROW_37_Right_37 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_17_152 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_29_271 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_23_177 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_625_ _676_/Q _625_/A2 _625_/B _697_/Q _629_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai211_1
+X_487_ _656_/Q _645_/B _487_/B _489_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_556_ _667_/Q _600_/A2 _558_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xg_reg\[8\].g_bit\[0\].genblk1.g_l.genblk1.g_d.u_l _709_/D _434_/ZN rst_n _305_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_341_ _341_/I _525_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_410_ _720_/Q ui_in[2] _415_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XFILLER_32_244 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_539_ _660_/Q _577_/B _545_/B1 _661_/Q _540_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+X_608_ _673_/Q _621_/B _612_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XTAP_TAPCELL_ROW_31_209 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_324_ _324_/I _563_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XTAP_TAPCELL_ROW_0_83 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_34_57 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xg_reg\[19\].g_bit\[0\].genblk1.g_l.g_c.u_l _709_/D _416_/ZN rst_n cfg_out[39] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xclkload1 _696_/CLK clkload1/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__inv_4
+XFILLER_1_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_28_Left_68 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_307_ _373_/B _375_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xg_reg\[7\].g_bit\[3\].genblk1.g_l.genblk1.g_d.u_l _712_/D _435_/ZN rst_n _373_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_20_26 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_28_177 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_29_24 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+Xhold46 _706_/Q _707_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_15 cfg_out[49] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_26 cfg_out[60] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_37 uio_oe[7] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tieh
+Xg_reg\[18\].g_bit\[4\].genblk1.g_l.g_c.u_l _713_/D _417_/ZN rst_n cfg_out[35] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_15_26 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_25_125 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_31_47 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xl_r0_b3 _713_/D _439_/ZN rst_n r0_b3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_21_80 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+X_572_ _572_/A1 _622_/C _572_/B1 _572_/B2 _573_/I0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai22_1
+X_710_ _710_/D _715_/CLK _711_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_641_ _641_/A1 _641_/A2 _641_/B _648_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+XPHY_EDGE_ROW_15_Left_55 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_17_153 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_23_178 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_27_209 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_486_ _644_/A1 _653_/C _643_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_555_ _555_/I0 _665_/Q _577_/B _665_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_624_ _634_/S _479_/B _478_/Z _694_/Q _624_/C _629_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai221_1
+XFILLER_26_242 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_35_220 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_37_24 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_340_ _340_/I _521_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_538_ _631_/C _600_/A2 _577_/B _545_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+Xg_reg\[11\].g_bit\[1\].genblk1.g_l.genblk1.g_d.u_l _710_/D _431_/ZN rst_n _323_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_607_ _607_/A1 _621_/B _607_/B _672_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_23_212 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_469_ spk_in[6] spk_in[22] _470_/S uo_out[6] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_323_ _323_/I _554_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XTAP_TAPCELL_ROW_0_84 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_i1_b0 _714_/D _442_/ZN rst_n i1_b0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xclkload2 _698_/CLK clkload2/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__inv_4
+XFILLER_34_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_3_Left_43 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_306_ _306_/I _374_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_29_58 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+Xhold47 _682_/Q _681_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_16 cfg_out[50] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_27 cfg_out[61] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xg_reg\[10\].g_bit\[4\].genblk1.g_l.genblk1.g_d.u_l _713_/D _432_/ZN rst_n _606_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_19_80 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+Xl_r0_b4 _714_/D _439_/ZN rst_n r0_b4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_0_269 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_24_170 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_1_Right_1 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_571_ _571_/A1 _444_/Z _622_/C _572_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_640_ _588_/B _640_/A2 _640_/A3 _641_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+XFILLER_22_107 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_30_173 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_17_154 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[14\].g_bit\[7\].genblk1.g_l.genblk1.g_d.u_l _716_/D _425_/ZN rst_n _583_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_26_37 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XFILLER_7_94 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_23_179 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XPHY_EDGE_ROW_32_Left_72 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_485_ _485_/I _500_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_554_ _554_/A1 _622_/C _554_/B1 _554_/B2 _555_/I0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai22_1
+X_623_ _623_/A1 _623_/A2 _675_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+Xl_i4_b0 _713_/D _440_/ZN rst_n i4_b0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_399_ _388_/B _403_/A2 probe_en_c[1] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_468_ spk_in[5] spk_in[21] _470_/S uo_out[5] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_537_ _605_/A1 _537_/A2 _537_/A3 _577_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+Xload_slew1 _707_/Q _725_/RN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_4
+X_606_ _606_/A1 _479_/B _530_/Z _607_/A1 _621_/B _607_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+X_322_ _322_/I _633_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_1_172 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_0_85 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_34_37 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XFILLER_7_209 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xl_i1_b1 _715_/D _442_/ZN rst_n i1_b1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xclkload3 _720_/CLK clkload3/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
+XFILLER_6_242 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_305_ _305_/I _351_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_3_278 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xhold48 _685_/Q _684_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_17 cfg_out[51] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_28 cfg_out[62] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xg_reg\[7\].g_bit\[5\].genblk1.g_l.genblk1.g_p.u_l _714_/D _435_/ZN rst_n probe_sub_raw[1]
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_32_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_31_27 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XFILLER_33_160 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_570_ _670_/Q _600_/A2 _572_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_24_160 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_17_155 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_26_188 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xclkbuf_0_clk clk clkbuf_0_clk/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+X_699_ _702_/Q _725_/RN _723_/CLK _699_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XPHY_EDGE_ROW_15_Right_15 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_24_Right_24 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_32_81 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_33_Right_33 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_484_ _660_/Q _645_/B _485_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_553_ _553_/A1 _444_/Z _622_/C _554_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_622_ _694_/Q _622_/A2 _622_/B1 _622_/B2 _622_/C _623_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai221_1
+XTAP_TAPCELL_ROW_3_96 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_i4_b1 _714_/D _440_/ZN rst_n i4_b1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_26_244 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_11_128 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_5_104 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_32_247 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+X_398_ _398_/A1 _391_/Z _398_/A3 _398_/A4 _403_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand4_1
+X_467_ spk_in[4] spk_in[20] _470_/S uo_out[4] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_536_ _600_/A2 _604_/A2 _537_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_605_ _605_/A1 _605_/A2 _621_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XFILLER_2_107 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XTAP_TAPCELL_ROW_0_86 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_321_ _676_/Q _629_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_34_27 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_519_ _658_/Q _519_/A2 _519_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__xor2_1
+Xl_i1_b2 _716_/D _442_/ZN rst_n i1_b2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_304_ _698_/Q _654_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xg_reg\[8\].g_bit\[7\].genblk1.g_l.genblk1.g_d.u_l _716_/D _434_/ZN rst_n _370_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[13\].g_bit\[2\].genblk1.g_l.genblk1.g_d.u_l _711_/D _427_/ZN rst_n _557_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xhold49 _721_/Q _722_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_18 cfg_out[52] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xhold38 _689_/Q _688_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+XFILLER_19_158 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_34_117 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xclkbuf_regs_0_clk clk clkbuf_regs_0_clk/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+XFILLER_25_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_21_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_26_189 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[15\].g_bit\[0\].genblk1.g_l.g_c.u_l _709_/D _423_/ZN rst_n cfg_out[7] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_698_ _698_/D wire2/Z _698_/CLK _698_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_8_102 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_483_ _483_/A1 _482_/B _322_/I _483_/B1 _483_/B2 _483_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai32_1
+X_552_ _666_/Q _600_/A2 _554_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_621_ _694_/Q _453_/Z _621_/B _622_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_12_164 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_35_256 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XPHY_EDGE_ROW_19_Left_59 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_3_97 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_i4_b2 _715_/D _440_/ZN rst_n i4_b2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[12\].g_bit\[5\].genblk1.g_l.genblk1.g_d.u_l _714_/D _429_/ZN rst_n _333_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_26_223 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_11_129 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_5_105 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_27_60 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_397_ _377_/Z _382_/I probe_rsel[1] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_466_ spk_in[3] spk_in[19] _470_/S uo_out[3] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_535_ _694_/Q _679_/Q _680_/Q _631_/C _604_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor4_1
+Xload_slew3 wire2/I _695_/RN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_4
+X_604_ _534_/B _604_/A2 _605_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_22_281 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_0_87 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_320_ _677_/Q _632_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_449_ _524_/C _586_/C _696_/Q _519_/A2 _505_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand4_1
+X_518_ _518_/A1 _524_/B _518_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+Xl_i1_b3 _709_/D _441_/ZN rst_n i1_b3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xl_ib_x2 _712_/D _434_/ZN rst_n ib_x2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_6_244 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_303_ _658_/Q _586_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xl_bias_en _715_/D _436_/ZN rst_n bias_en VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XPHY_EDGE_ROW_7_Left_47 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xneuron_ctrl_19 cfg_out[53] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xhold39 _686_/Q _685_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xg_reg\[6\].g_bit\[1\].genblk1.g_l.g_c.u_l _710_/D _436_/ZN rst_n cfg_out[1] VDD VDD
++ VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_0_206 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_18_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_16_107 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_21_84 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_7_20 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_766_ spk_in[13] uio_out[5] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_1
+X_697_ _697_/D wire2/I _698_/CLK _697_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_21_121 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_21_165 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XPHY_EDGE_ROW_5_Right_5 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_551_ _551_/A1 _577_/B _551_/B _664_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_620_ _620_/I _622_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_8_125 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_3_98 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_482_ _633_/A2 spk_in[0] _482_/B _483_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xl_i4_b3 _716_/D _440_/ZN rst_n i4_b3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XTAP_TAPCELL_ROW_36_230 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_5_106 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[16\].g_bit\[1\].genblk1.g_l.g_c.u_l _710_/D _419_/ZN rst_n cfg_out[16] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_17_279 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_27_94 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XPHY_EDGE_ROW_36_Left_76 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_396_ _398_/A1 _396_/A2 _396_/B probe_en_c[0] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_465_ spk_in[2] spk_in[18] _470_/S uo_out[2] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_534_ _696_/Q _653_/C _534_/B _537_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xload_slew4 _707_/Q wire2/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_8
+Xg_reg\[7\].g_bit\[2\].genblk1.g_l.genblk1.g_d.u_l _711_/D _435_/ZN rst_n _306_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[22\].g_bit\[2\].genblk1.g_l.g_c.u_l _711_/D _413_/ZN rst_n cfg_out[65] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_603_ _577_/B _603_/A2 _603_/A3 _603_/B _671_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai31_1
+XFILLER_4_172 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_4_32 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_1_142 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_9_253 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_379_ _377_/Z _402_/A2 _400_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_448_ _600_/A2 _624_/C _448_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_517_ _644_/A1 _590_/C _586_/C _524_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+Xl_i1_b4 _710_/D _441_/ZN rst_n i1_b4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_10_252 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_302_ _659_/Q _524_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XPHY_EDGE_ROW_23_Left_63 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_34_119 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_35_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_25_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xg_reg\[11\].g_bit\[0\].genblk1.g_l.genblk1.g_d.u_l _709_/D _431_/ZN rst_n _494_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_765_ spk_in[12] uio_out[4] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_1
+X_696_ _696_/D wire2/Z _696_/CLK _696_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XPHY_EDGE_ROW_10_Left_50 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_12_199 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_16_52 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_29_222 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_29_233 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_32_73 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_8_104 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_11_Right_11 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_20_Right_20 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_22_172 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_3_99 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_481_ ui_in[4] _322_/I _483_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_550_ _494_/B _631_/C _577_/B _550_/C _551_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+XFILLER_26_247 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_36_231 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_5_107 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_i4_b4 _709_/D _439_/ZN rst_n i4_b4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xneuron_ctrl_6 cfg_out[12] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+X_679_ _679_/D _695_/RN _725_/CLK _679_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_464_ spk_in[1] spk_in[17] _470_/S uo_out[1] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_533_ _631_/C _479_/C _534_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_602_ _671_/Q _577_/B _603_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_395_ _395_/A1 _398_/A4 _396_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+Xclkbuf_1_0__f_u_lif.d_clk clkbuf_0_u_lif.d_clk/Z _693_/CLK VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+Xg_reg\[17\].g_bit\[2\].genblk1.g_l.g_c.u_l _711_/D _418_/ZN rst_n cfg_out[25] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[10\].g_bit\[3\].genblk1.g_l.genblk1.g_d.u_l _712_/D _432_/ZN rst_n _341_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_8_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_30_204 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_378_ _312_/I _381_/A1 _402_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_447_ _696_/Q _631_/A2 _624_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_516_ _697_/Q _516_/A2 _698_/Q _518_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+Xg_reg\[16\].g_bit\[6\].genblk1.g_l.g_c.u_l _715_/D _419_/ZN rst_n cfg_out[21] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_6_279 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_301_ _657_/Q _590_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xg_reg\[22\].g_bit\[7\].genblk1.g_l.g_c.u_l _716_/D _413_/ZN rst_n cfg_out[70] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[14\].g_bit\[6\].genblk1.g_l.genblk1.g_d.u_l _715_/D _425_/ZN rst_n _584_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_36_172 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_21_86 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_764_ spk_in[11] uio_out[3] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_1
+X_695_ _695_/D _695_/RN _725_/CLK _695_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_23_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_8_116 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_29_212 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_22_173 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_39_240 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_480_ _480_/I _725_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xneuron_ctrl_7 cfg_out[13] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+X_678_ _678_/D _695_/RN _723_/CLK _678_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_601_ _326_/I _622_/C _603_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_4_174 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_4_34 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_394_ _394_/A1 _404_/A3 _398_/A4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_463_ spk_in[0] spk_in[16] _470_/S uo_out[0] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_532_ _530_/Z _532_/A2 _605_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XTAP_TAPCELL_ROW_30_205 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_377_ _380_/B _377_/A2 _377_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+X_446_ _524_/C _586_/C _519_/A2 _631_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+X_515_ _656_/Q _657_/Q _658_/Q _521_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+Xg_reg\[7\].g_bit\[4\].genblk1.g_l.genblk1.g_p.u_l _713_/D _435_/ZN rst_n probe_sub
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_6_247 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_300_ _656_/Q _644_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xg_reg\[18\].g_bit\[3\].genblk1.g_l.g_c.u_l _712_/D _417_/ZN rst_n cfg_out[34] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_429_ _429_/A1 _442_/A2 _429_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xg_reg\[17\].g_bit\[7\].genblk1.g_l.g_c.u_l _716_/D _418_/ZN rst_n cfg_out[30] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_15_176 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_763_ spk_in[10] uio_out[2] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_1
+X_694_ _694_/D wire2/I _698_/CLK _694_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffsnq_1
+XFILLER_16_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_38_279 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_16_54 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_22_174 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_39_241 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_8_117 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_706__29 _706_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tieh
+XPHY_EDGE_ROW_9_Right_9 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_677_ _677_/D wire2/Z _696_/CLK _677_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_34_271 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+Xneuron_ctrl_8 cfg_out[14] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xg_reg\[8\].g_bit\[6\].genblk1.g_l.genblk1.g_d.u_l _715_/D _434_/ZN rst_n _369_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_393_ _398_/A1 _391_/Z _398_/A3 _395_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+X_462_ _634_/S _479_/B _462_/B _694_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_531_ _531_/A1 _705_/D _453_/Z _532_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+X_600_ _600_/A1 _600_/A2 _597_/Z _698_/Q _600_/C _603_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+XFILLER_23_208 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xg_reg\[13\].g_bit\[1\].genblk1.g_l.genblk1.g_d.u_l _710_/D _427_/ZN rst_n _553_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_514_ _514_/I _657_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XTAP_TAPCELL_ROW_30_206 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_376_ _380_/C _376_/A2 _376_/B1 _376_/B2 _377_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+X_445_ _656_/Q _657_/Q _519_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_10_244 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_24_98 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_359_ _373_/B _312_/I _384_/A2 _376_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+X_428_ _428_/A1 _428_/A2 _428_/A3 _442_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+XFILLER_36_174 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_1_90 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XPHY_EDGE_ROW_27_Left_67 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xg_reg\[12\].g_bit\[4\].genblk1.g_l.genblk1.g_d.u_l _713_/D _429_/ZN rst_n _642_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_18_185 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_762_ spk_in[9] uio_out[1] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_1
+X_693_ _693_/D _693_/CLK _693_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_15_111 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_23_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_30_169 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_38_214 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_38_247 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_32
+XTAP_TAPCELL_ROW_16_150 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_16_33 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_21_169 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_29_214 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_32_10 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_39_242 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_8_118 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_22_175 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_676_ _676_/D wire2/Z _696_/CLK _676_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_7_151 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_14_Left_54 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xneuron_ctrl_9 cfg_out[43] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+XFILLER_25_261 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_4_121 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_392_ _385_/B _312_/I _392_/B _398_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_461_ _694_/Q _631_/C _479_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_530_ _694_/Q _622_/C _530_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+Xg_reg\[11\].g_bit\[7\].genblk1.g_l.genblk1.g_d.u_l _716_/D _431_/ZN rst_n _326_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_659_ _659_/D wire2/Z _696_/CLK _659_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XTAP_TAPCELL_ROW_30_207 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_375_ _385_/B _406_/A2 _375_/B _376_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_444_ _697_/Q _698_/Q _444_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+X_513_ _657_/Q _506_/B _508_/S _513_/B2 _514_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+XFILLER_24_33 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_6_249 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_358_ _374_/B _385_/B _384_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_427_ _429_/A1 _441_/A2 _427_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XPHY_EDGE_ROW_18_Right_18 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_27_Right_27 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_1_91 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_35_32 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_35_65 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XPHY_EDGE_ROW_2_Left_42 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_36_Right_36 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_21_67 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_761_ spk_in[8] uio_out[0] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_1
+XFILLER_16_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_38_204 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_25_184 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[7\].g_bit\[1\].genblk1.g_l.genblk1.g_d.u_l _710_/D _435_/ZN rst_n _385_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_692_ _692_/D _693_/CLK _692_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_29_226 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_16_151 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_39_243 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_8_119 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_r1_b0 _715_/D _439_/ZN rst_n r1_b0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XPHY_EDGE_ROW_0_Right_0 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_675_ _675_/D wire2/I _698_/CLK _675_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_17_207 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_10_124 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_4_100 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_391_ _375_/B _390_/Z _391_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+X_460_ _624_/C _525_/A2 _631_/C _696_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_31_254 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XFILLER_4_177 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_4_37 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_31_Left_71 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_33_216 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_658_ _658_/D wire2/Z _696_/CLK _658_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_589_ _644_/A1 _653_/C _589_/B _591_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_374_ _385_/B _406_/A2 _374_/B _376_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_443_ _697_/Q _698_/Q _600_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_512_ _600_/A2 _509_/Z _512_/A3 _512_/B _513_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai31_1
+XFILLER_36_121 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+X_357_ _311_/I _381_/A1 probe_en_c4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+X_426_ _717_/D _428_/A2 _428_/A3 _441_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+XFILLER_10_25 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_3_209 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xclkbuf_2_3__f_clk_regs clkbuf_0_clk_regs/Z _698_/CLK VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+X_409_ _719_/D _430_/A2 _438_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XFILLER_24_168 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_19_160 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_15_135 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_25_185 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_760_ probe_sub probe_sub_raw[0] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_1
+X_691_ _691_/D _693_/CLK _691_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xg_reg\[10\].g_bit\[2\].genblk1.g_l.genblk1.g_d.u_l _711_/D _432_/ZN rst_n _340_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_32_12 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_32_45 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_39_244 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_r1_b1 _716_/D _439_/ZN rst_n r1_b1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[23\].g_bit\[0\].genblk1.g_l.genblk1.g_d.u_l _709_/D _411_/ZN rst_n _470_/S
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_674_ _674_/D wire2/I _723_/CLK _674_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_14_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_7_142 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_25_263 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_34_263 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_4_101 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_390_ _306_/I _387_/Z _390_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__xor2_1
+Xg_reg\[14\].g_bit\[5\].genblk1.g_l.genblk1.g_d.u_l _714_/D _425_/ZN rst_n _581_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_4_123 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_10_125 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_33_217 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_657_ _657_/D wire2/Z _696_/CLK _657_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_588_ _588_/A1 _643_/B1 _588_/B _588_/C _593_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai211_1
+X_373_ _306_/I _312_/I _373_/B _380_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_442_ _414_/Z _442_/A2 _442_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_511_ _657_/Q _698_/Q _511_/A3 _645_/B _512_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor4_1
+X_709_ _709_/D _715_/CLK _710_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_24_68 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_39_163 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+Xclkbuf_2_2__f_clk_regs clkbuf_0_clk_regs/Z _696_/CLK VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+X_356_ _374_/B _407_/A1 _356_/A3 _381_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+X_425_ _429_/A1 _440_/A2 _425_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_10_59 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_35_34 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_36_177 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xg_reg\[6\].g_bit\[0\].genblk1.g_l.g_c.u_l _709_/D _436_/ZN rst_n cfg_out[0] VDD VDD
++ VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_18_177 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_2_243 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_408_ _717_/D _718_/D _416_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XTAP_TAPCELL_ROW_19_161 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_339_ _339_/I _507_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_15_158 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_21_69 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_25_186 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_690_ _690_/D _693_/CLK _690_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_20_194 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_29_228 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_37_261 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_39_245 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_r1_b2 _709_/D _438_/ZN rst_n r1_b2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[16\].g_bit\[0\].genblk1.g_l.g_c.u_l _709_/D _419_/ZN rst_n cfg_out[15] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[22\].g_bit\[1\].genblk1.g_l.g_c.u_l _710_/D _413_/ZN rst_n cfg_out[64] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_673_ _673_/D wire2/I _723_/CLK _673_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_17_209 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_27_68 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_34_275 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_4_102 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_4_113 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_4_146 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_10_126 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_725_ _725_/D _725_/RN _725_/CLK _725_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_656_ _656_/D wire2/Z _696_/CLK _656_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_587_ _644_/A1 _587_/A2 _653_/C _588_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or3_1
+XFILLER_31_278 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_18_Left_58 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_33_218 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[9\].g_bit\[2\].genblk1.g_l.genblk1.g_d.u_l _711_/D _433_/ZN rst_n _322_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xclkbuf_2_1__f_clk_regs clkbuf_0_clk_regs/Z _723_/CLK VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+XFILLER_13_212 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_38_45 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+X_372_ _372_/A1 _372_/A2 _380_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_441_ _414_/Z _441_/A2 _441_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_510_ _696_/Q _509_/Z _512_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_708_ ui_in[1] _715_/CLK _709_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_639_ _644_/A1 _639_/A2 _640_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_39_197 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_355_ _375_/B _371_/B _372_/A2 _356_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+X_424_ _428_/A1 _718_/D _428_/A3 _440_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+XFILLER_35_24 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_35_57 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_4_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XPHY_EDGE_ROW_14_Right_14 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_23_Right_23 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_33_148 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XPHY_EDGE_ROW_32_Right_32 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_19_162 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_338_ _670_/Q _578_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_407_ _407_/A1 _312_/I _407_/A3 probe_sel_bay[2] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+Xg_reg\[8\].g_bit\[5\].genblk1.g_l.genblk1.g_d.u_l _714_/D _434_/ZN rst_n _368_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_32_192 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_6_Left_46 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_25_187 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[13\].g_bit\[0\].genblk1.g_l.genblk1.g_d.u_l _709_/D _427_/ZN rst_n _548_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_37_273 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_39_246 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_r1_b3 _710_/D _438_/ZN rst_n r1_b3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[6\].g_bit\[5\].genblk1.g_l.g_c.u_l _714_/D _436_/ZN rst_n cfg_out[5] VDD VDD
++ VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_28_240 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_672_ _672_/D wire2/I _698_/CLK _672_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_14_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_34_243 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_4_Right_4 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_4_103 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xclkbuf_2_0__f_clk_regs clkbuf_0_clk_regs/Z _725_/CLK VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+XTAP_TAPCELL_ROW_10_127 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_724_ _724_/D _707_/Q _725_/CLK _724_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_17_80 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_33_219 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[17\].g_bit\[1\].genblk1.g_l.g_c.u_l _710_/D _418_/ZN rst_n cfg_out[24] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_655_ _655_/D _688_/CLK _693_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_586_ _583_/Z _586_/A2 _659_/Q _586_/C _593_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+XFILLER_22_279 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_371_ probe_sub_raw[1] probe_sub _371_/B _398_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_440_ _414_/Z _440_/A2 _440_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xg_reg\[16\].g_bit\[5\].genblk1.g_l.g_c.u_l _714_/D _419_/ZN rst_n cfg_out[20] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_0_172 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XPHY_EDGE_ROW_35_Left_75 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_569_ _569_/A1 _577_/B _569_/B _668_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+Xg_reg\[12\].g_bit\[3\].genblk1.g_l.genblk1.g_d.u_l _712_/D _429_/ZN rst_n _639_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_707_ _707_/D rst_n _723_/CLK _707_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_2
+X_638_ _656_/Q _645_/B _638_/B _640_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_24_37 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_5_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xg_reg\[22\].g_bit\[6\].genblk1.g_l.g_c.u_l _715_/D _413_/ZN rst_n cfg_out[69] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_354_ probe_sub_raw[1] probe_sub _372_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_423_ _429_/A1 _439_/A2 _423_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_36_113 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_36_179 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xl_i2_b0 _711_/D _441_/ZN rst_n i2_b0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_35_69 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_25_80 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_33_138 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_22_Left_62 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_28_196 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_337_ _668_/Q _569_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_406_ _385_/B _406_/A2 _407_/A3 probe_sel_bay[1] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+XTAP_TAPCELL_ROW_19_163 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[11\].g_bit\[6\].genblk1.g_l.genblk1.g_d.u_l _715_/D _431_/ZN rst_n _327_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_15_127 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_12_119 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_32_37 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_39_247 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_r1_b4 _711_/D _438_/ZN rst_n r1_b4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XTAP_TAPCELL_ROW_13_136 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_7_112 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_671_ _671_/D _695_/RN _725_/CLK _671_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_34_277 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_36_228 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_25_200 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_33_80 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_723_ _723_/D _707_/Q _723_/CLK _723_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_654_ _654_/A1 _653_/B _654_/B1 _654_/B2 _680_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+X_585_ _590_/C _653_/C _585_/A3 _586_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+XFILLER_12_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_30_280 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_9_218 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_370_ ui_in[6] _370_/A2 rt_out[3] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+X_706_ _706_/D rst_n _723_/CLK _706_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_637_ _657_/Q _645_/B _643_/B1 _637_/B2 _637_/C _641_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+X_499_ _501_/A2 _501_/A3 _503_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_568_ _487_/B _631_/C _577_/B _568_/C _569_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+Xg_reg\[18\].g_bit\[2\].genblk1.g_l.g_c.u_l _711_/D _417_/ZN rst_n cfg_out[33] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_353_ _353_/A1 bias_en ua0_int VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+X_422_ _717_/D _718_/D _428_/A3 _439_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+Xg_reg\[7\].g_bit\[0\].genblk1.g_l.genblk1.g_d.u_l _709_/D _435_/ZN rst_n _312_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_36_125 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xl_i2_b1 _712_/D _441_/ZN rst_n i2_b1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[17\].g_bit\[6\].genblk1.g_l.g_c.u_l _715_/D _418_/ZN rst_n cfg_out[29] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XTAP_TAPCELL_ROW_28_197 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_336_ _666_/Q _560_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_405_ _385_/B _312_/I _407_/A3 probe_sel_bay[0] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+XFILLER_11_94 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_15_139 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_37_275 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_319_ _319_/I _590_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xclkbuf_1_0__f_clk clkbuf_0_clk/Z clkbuf_1_0__f_clk/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+XFILLER_20_164 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_32_49 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_7_113 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_670_ _670_/D _725_/RN _725_/CLK _670_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_19_264 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_13_137 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_21_170 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_36_229 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_25_223 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_722_ _722_/D _707_/Q _723_/CLK _723_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_653_ _654_/A1 _597_/Z _653_/B _653_/C _654_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai211_1
+X_584_ _656_/Q _584_/A2 _585_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_38_37 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_39_167 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_8_252 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_498_ _498_/A1 _498_/A2 _641_/B _501_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_567_ _567_/A1 _567_/A2 _568_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_705_ _705_/D wire2/I _723_/CLK _705_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_636_ _656_/Q _645_/B _636_/B _637_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_421_ _720_/Q _421_/A2 _428_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_14_94 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_352_ ua0_s1 ua0_stim ua0_s0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xg_reg\[10\].g_bit\[1\].genblk1.g_l.genblk1.g_d.u_l _710_/D _432_/ZN rst_n _511_/A3
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_619_ _674_/Q _452_/Z _675_/Q _620_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xl_i2_b2 _713_/D _441_/ZN rst_n i2_b2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[19\].g_bit\[3\].genblk1.g_l.g_c.u_l _712_/D _416_/ZN rst_n cfg_out[42] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_18_115 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_28_198 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_335_ _664_/Q _551_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_404_ _311_/I _404_/A2 _404_/A3 _407_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+XPHY_EDGE_ROW_10_Right_10 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xg_reg\[18\].g_bit\[7\].genblk1.g_l.g_c.u_l _716_/D _417_/ZN rst_n cfg_out[38] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[14\].g_bit\[4\].genblk1.g_l.genblk1.g_d.u_l _713_/D _425_/ZN rst_n _582_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_2_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_318_ _318_/I _589_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XTAP_TAPCELL_ROW_7_114 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_11_187 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_34_235 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_13_138 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_21_171 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_25_202 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_27_28 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_32
+X_721_ _721_/D _725_/RN _723_/CLK _721_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_652_ _648_/B _649_/Z _652_/A3 _652_/B _679_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai31_1
+X_583_ _644_/A1 _583_/A2 _653_/C _583_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or3_1
+XFILLER_3_172 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XPHY_EDGE_ROW_8_Right_8 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xg_reg\[13\].g_bit\[7\].genblk1.g_l.genblk1.g_d.u_l _716_/D _427_/ZN rst_n _600_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XPHY_EDGE_ROW_39_Right_39 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_0_142 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_497_ _656_/Q _563_/A1 _588_/B _497_/C _498_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+X_566_ _566_/A1 _444_/Z _622_/C _567_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_704_ _704_/D _707_/Q _723_/CLK _705_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_635_ _645_/B _653_/B _648_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XPHY_EDGE_ROW_39_Left_79 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_30_61 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_39_70 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_5_212 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_351_ _351_/A1 _353_/A1 ua0_stim VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+X_420_ _719_/D _720_/D _429_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_549_ _549_/A1 _549_/A2 _550_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xl_i2_b3 _714_/D _441_/ZN rst_n i2_b3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_618_ _675_/Q _621_/B _623_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XFILLER_25_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_28_199 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_334_ _695_/Q _462_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_403_ _389_/I _403_/A2 probe_en_c[3] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_2_10 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_32_174 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_15_119 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+Xclkbuf_0_ui_in[0] ui_in[0] clkbuf_0_ui_in[0]/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+XFILLER_11_52 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_11_96 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_26_Left_66 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_24_180 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_317_ ui_in[2] _421_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_20_166 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_28_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_7_115 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[9\].g_bit\[1\].genblk1.g_l.genblk1.g_d.u_l _710_/D _433_/ZN rst_n _482_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XTAP_TAPCELL_ROW_13_139 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_34_247 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XFILLER_16_247 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_720_ _720_/D _720_/CLK _720_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_651_ _654_/A1 _597_/Z _652_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_582_ _582_/A1 _643_/B1 _582_/B _590_/C _593_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai211_1
+XFILLER_33_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_32_212 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XPHY_EDGE_ROW_13_Left_53 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_0_176 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_496_ _656_/Q _645_/B _496_/B _497_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_565_ _669_/Q _600_/A2 _567_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xg_reg\[8\].g_bit\[4\].genblk1.g_l.genblk1.g_d.u_l _713_/D _434_/ZN rst_n _367_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_703_ ui_in[7] _707_/Q _723_/CLK _703_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_634_ _678_/Q _634_/I1 _634_/S _678_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+XFILLER_10_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_39_169 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_1_88 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_350_ _351_/A1 _353_/A1 ua0_s1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_479_ _679_/Q _680_/Q _479_/B _479_/C _480_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai211_1
+X_548_ _548_/A1 _444_/Z _622_/C _549_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xl_i2_b4 _715_/D _441_/ZN rst_n i2_b4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_617_ _617_/A1 _617_/A2 _617_/B _674_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+XFILLER_25_84 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_333_ _333_/I _643_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_402_ _377_/Z _402_/A2 _402_/B probe_rsel[3] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_23_142 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_1_Left_41 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_16_148 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_24_181 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_316_ _720_/D _430_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xg_reg\[7\].g_bit\[7\].genblk1.g_l.genblk1.g_d.u_l _716_/D _435_/ZN rst_n _371_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_20_156 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_37_245 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XFILLER_11_112 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_11_189 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_22_41 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_28_201 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xg_reg\[12\].g_bit\[2\].genblk1.g_l.genblk1.g_d.u_l _711_/D _429_/ZN rst_n _638_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_650_ _650_/A1 _650_/A2 _652_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+X_581_ _644_/A1 _581_/A2 _653_/C _582_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or3_1
+XTAP_TAPCELL_ROW_32_213 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_0_100 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_0_144 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_0_199 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_495_ _657_/Q _645_/B _643_/B1 _554_/A1 _495_/C _498_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+X_564_ _564_/I0 _667_/Q _577_/B _667_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_702_ _702_/D _725_/RN _483_/ZN _702_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_633_ _482_/B _633_/A2 _633_/B _634_/I1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+XFILLER_39_104 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_30_Left_70 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xg_reg\[11\].g_bit\[5\].genblk1.g_l.genblk1.g_d.u_l _714_/D _431_/ZN rst_n _325_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_30_96 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_36_107 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_39_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_1_89 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_478_ _696_/Q _444_/Z _478_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+X_547_ _665_/Q _600_/A2 _549_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_616_ _694_/Q _616_/A2 _622_/C _617_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xclkbuf_0_clk_regs clkbuf_regs_0_clk/Z clkbuf_0_clk_regs/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+XFILLER_18_107 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_1_250 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_25_30 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XFILLER_2_12 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_332_ _332_/I _637_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_401_ _380_/B _389_/I _396_/B probe_en_c[2] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+XTAP_TAPCELL_ROW_16_149 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xu_lif.u_cg.u_icg_5 u_lif.u_cg.u_icg/TE VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+XFILLER_28_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_24_182 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_315_ _718_/D _428_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_22_53 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xg_reg\[22\].g_bit\[0\].genblk1.g_l.g_c.u_l _709_/D _413_/ZN rst_n cfg_out[63] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[15\].g_bit\[3\].genblk1.g_l.g_c.u_l _712_/D _423_/ZN rst_n cfg_out[10] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_0_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_6_161 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_33_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_33_271 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_3_164 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_580_ _676_/Q _627_/A2 _580_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__xor2_1
+XTAP_TAPCELL_ROW_32_214 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_0_112 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_0_167 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_28_63 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_17_Right_17 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_26_Right_26 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_563_ _563_/A1 _622_/C _563_/B1 _563_/B2 _564_/I0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai22_1
+X_701_ _701_/D _707_/Q _723_/CLK _701_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_632_ _632_/A1 _632_/A2 _632_/A3 _653_/B _632_/B2 _677_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai32_1
+XFILLER_12_252 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_35_Right_35 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_494_ _656_/Q _645_/B _494_/B _495_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_30_53 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_477_ _697_/Q _698_/Q _696_/Q _479_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+X_546_ _546_/I _663_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_615_ _674_/Q _452_/Z _610_/B _615_/B2 _617_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+X_331_ _680_/Q _654_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_400_ _400_/A1 _402_/B probe_rsel[2] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xwire2 wire2/I wire2/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__buf_4
+X_529_ _524_/C _528_/Z _529_/B _659_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xg_reg\[6\].g_bit\[4\].genblk1.g_l.g_c.u_l _713_/D _436_/ZN rst_n cfg_out[4] VDD VDD
++ VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_14_144 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_14_177 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_37_269 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_24_183 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_314_ _717_/D _428_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_11_114 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_20_147 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_28_203 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_28_247 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_22_32 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_8_34 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_18_280 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_26_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_6_173 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xg_reg\[17\].g_bit\[0\].genblk1.g_l.g_c.u_l _709_/D _418_/ZN rst_n cfg_out[23] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[10\].g_bit\[0\].genblk1.g_l.genblk1.g_d.u_l _709_/D _432_/ZN rst_n _339_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_30_242 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_30_264 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_3_176 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_32_215 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[16\].g_bit\[4\].genblk1.g_l.g_c.u_l _713_/D _419_/ZN rst_n cfg_out[19] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[22\].g_bit\[5\].genblk1.g_l.g_c.u_l _714_/D _413_/ZN rst_n cfg_out[68] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_700_ _700_/D _707_/Q _723_/CLK _701_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XFILLER_12_242 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_39_106 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_5_68 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_493_ _659_/Q _586_/C _641_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_562_ _562_/A1 _444_/Z _622_/C _563_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_631_ _696_/Q _631_/A2 _631_/B _631_/C _653_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+XPHY_EDGE_ROW_17_Left_57 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xg_reg\[14\].g_bit\[3\].genblk1.g_l.genblk1.g_d.u_l _712_/D _425_/ZN rst_n _319_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_30_32 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_30_65 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_476_ _698_/Q _696_/Q _631_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_545_ _663_/Q _577_/B _545_/B1 _664_/Q _546_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+X_614_ _694_/Q _674_/Q _615_/B2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_330_ _679_/Q _650_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_17_164 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_27_192 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_459_ _697_/Q _506_/A2 _525_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_528_ _508_/S _518_/Z _528_/A3 _528_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and3_1
+XFILLER_23_123 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_14_112 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_36_75 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_313_ ui_in[3] _483_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xg_reg\[13\].g_bit\[6\].genblk1.g_l.genblk1.g_d.u_l _715_/D _427_/ZN rst_n _575_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_20_126 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_20_137 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_11_137 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_11_159 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_22_55 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_5_Left_45 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_12_132 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_35_224 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_33_10 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_3_199 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_3_Right_3 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_0_169 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_28_87 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_492_ _492_/A1 _492_/A2 _647_/B _501_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_561_ _668_/Q _600_/A2 _563_/B1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xg_reg\[18\].g_bit\[1\].genblk1.g_l.g_c.u_l _710_/D _417_/ZN rst_n cfg_out[32] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_630_ _698_/Q _622_/C _624_/C _632_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+Xneuron_ctrl cfg_out[11] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xg_reg\[17\].g_bit\[5\].genblk1.g_l.g_c.u_l _714_/D _418_/ZN rst_n cfg_out[28] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XPHY_EDGE_ROW_34_Left_74 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_613_ _674_/Q _621_/B _617_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_475_ _631_/C _454_/Z _633_/B _724_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+X_544_ _544_/I _662_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xg_reg\[9\].g_bit\[0\].genblk1.g_l.genblk1.g_d.u_l _709_/D _433_/ZN rst_n _721_/D
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_25_66 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_2_37 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_27_193 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_389_ _389_/I _396_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_458_ _453_/Z _458_/A2 _458_/B _697_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_527_ _656_/Q _657_/Q _658_/Q _696_/Q _528_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai31_1
+XFILLER_14_146 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_36_10 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_312_ _312_/I _406_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_20_149 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_21_Left_61 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_22_34 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_36_271 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_29_200 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_34_208 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_12_133 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_17_78 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_35_225 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_r2_b0 _712_/D _438_/ZN rst_n r2_b0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_30_244 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_0_70 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_31_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_0_104 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_12_244 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_491_ _524_/C _658_/Q _647_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_560_ _560_/A1 _577_/B _560_/B _666_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XPHY_EDGE_ROW_13_Right_13 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_22_Right_22 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_689_ _689_/D _693_/CLK _689_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_14_79 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_30_34 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_39_32 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_31_Right_31 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xg_reg\[7\].g_bit\[6\].genblk1.g_l.genblk1.g_d.u_l _715_/D _435_/ZN rst_n _311_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_474_ _724_/Q _473_/Z _633_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_543_ _662_/Q _577_/B _545_/B1 _663_/Q _544_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+Xg_reg\[19\].g_bit\[2\].genblk1.g_l.g_c.u_l _711_/D _416_/ZN rst_n cfg_out[41] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_612_ _612_/A1 _612_/A2 _612_/B _673_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xg_reg\[12\].g_bit\[1\].genblk1.g_l.genblk1.g_d.u_l _710_/D _429_/ZN rst_n _332_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_9_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_27_194 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_526_ _508_/S _526_/A2 _529_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+Xg_reg\[18\].g_bit\[6\].genblk1.g_l.g_c.u_l _715_/D _417_/ZN rst_n cfg_out[37] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XTAP_TAPCELL_ROW_2_92 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_388_ _404_/A2 _387_/Z _388_/B _389_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_457_ _697_/Q _622_/C _516_/A2 _458_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+XFILLER_14_158 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_311_ _311_/I _394_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_20_128 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_509_ _644_/A1 _657_/Q _509_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__xor2_1
+XFILLER_11_139 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_6_110 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_12_134 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_29_201 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_35_226 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_r2_b1 _713_/D _438_/ZN rst_n r2_b1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[11\].g_bit\[4\].genblk1.g_l.genblk1.g_d.u_l _713_/D _431_/ZN rst_n _487_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_33_12 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_33_67 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_24_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_30_234 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_30_256 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_0_138 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_21_245 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_490_ _644_/A1 _490_/A2 _643_/B1 _490_/B2 _588_/B _492_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+X_688_ _688_/D _688_/CLK _688_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_30_24 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_39_44 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_473_ _701_/D _701_/Q _473_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__xor2_1
+X_542_ _542_/I _661_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_611_ _694_/Q _611_/A2 _622_/C _612_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xg_reg\[10\].g_bit\[7\].genblk1.g_l.genblk1.g_d.u_l _716_/D _432_/ZN rst_n _622_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_25_46 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XTAP_TAPCELL_ROW_27_195 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_2_93 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_387_ _385_/B _312_/I _387_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__xor2_1
+X_456_ _453_/Z _458_/A2 _634_/S VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_525_ _525_/A1 _525_/A2 _525_/B _526_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xclkbuf_1_1__f_ui_in[0] clkbuf_0_ui_in[0]/Z _715_/CLK VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+XFILLER_36_12 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_310_ probe_sub probe_sub_b VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+XFILLER_20_107 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+X_439_ _414_/Z _439_/A2 _439_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_508_ _656_/Q _508_/I1 _508_/S _656_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+XFILLER_9_174 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_21_168 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_19_207 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_12_135 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_29_202 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_6_111 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_35_227 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_24_276 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_33_35 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_32
+XPHY_EDGE_ROW_9_Left_49 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xl_r2_b2 _714_/D _438_/ZN rst_n r2_b2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_17_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_31_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_687_ _687_/D _693_/CLK _687_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XPHY_EDGE_ROW_7_Right_7 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_472_ _720_/Q spk_in[15] _472_/S uio_out[7] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_541_ _661_/Q _577_/B _545_/B1 _662_/Q _542_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+Xl_v0_c0 _709_/D _437_/ZN rst_n v0_c0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xclkbuf_1_0__f_ui_in[0] clkbuf_0_ui_in[0]/Z _720_/CLK VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+X_610_ _673_/Q _672_/Q _610_/B _612_/A1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_1_212 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_38_Left_78 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_2_94 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_386_ _373_/B _386_/A2 _392_/B _388_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_455_ _694_/Q _531_/A1 _705_/D _622_/C _458_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand4_1
+X_524_ _697_/Q _698_/Q _524_/B _524_/C _525_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai211_1
+Xu_lif.u_cg.u_icg clkbuf_1_0__f_clk/Z _448_/ZN u_lif.u_cg.u_icg/TE u_lif.u_cg.u_icg/Q
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__icgtp_1
+XFILLER_39_271 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_22_171 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_9_120 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_36_263 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_3_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_15_144 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_38_236 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_369_ ui_in[5] _369_/A2 rt_out[2] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+X_438_ _438_/A1 _442_/A2 _438_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_507_ _507_/A1 _525_/A2 _479_/C _656_/Q _508_/I1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai22_1
+XTAP_TAPCELL_ROW_21_169 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_29_203 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_18_252 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_19_6 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XPHY_EDGE_ROW_25_Left_65 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xl_i0_b0 _709_/D _442_/ZN rst_n i0_b0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[14\].g_bit\[2\].genblk1.g_l.genblk1.g_d.u_l _711_/D _425_/ZN rst_n _318_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_24_266 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_33_69 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xl_r2_b3 _715_/D _438_/ZN rst_n r2_b3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_23_80 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_21_236 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_24_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_38_177 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_686_ _686_/D _693_/CLK _686_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_30_37 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XFILLER_39_24 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XPHY_EDGE_ROW_12_Left_52 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_471_ _725_/Q spk_in[14] _472_/S uio_out[6] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_540_ _540_/I _660_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Xl_v0_c1 _710_/D _437_/ZN rst_n v0_c1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[13\].g_bit\[5\].genblk1.g_l.genblk1.g_d.u_l _714_/D _427_/ZN rst_n _571_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_669_ _669_/D _725_/RN _725_/CLK _669_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+XTAP_TAPCELL_ROW_2_95 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_385_ _306_/I _312_/I _385_/B _386_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_454_ _694_/Q _531_/A1 _705_/D _454_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and3_1
+X_523_ _586_/C _508_/S _523_/B _658_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Xl_i3_b0 _716_/D _441_/ZN rst_n i3_b0 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_7_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_9_121 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_13_161 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_36_242 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_9_176 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_15_145 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_38_237 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_368_ ui_in[4] _368_/A2 rt_out[1] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+X_437_ _438_/A1 _441_/A2 _437_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_506_ _698_/Q _506_/A2 _506_/B _508_/S VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+Xg_reg\[15\].g_bit\[2\].genblk1.g_l.g_c.u_l _711_/D _423_/ZN rst_n cfg_out[9] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_19_209 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_22_49 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_36_275 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_29_Right_29 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XFILLER_18_242 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_33_267 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_6_113 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XPHY_EDGE_ROW_0_Left_40 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_38_Right_38 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xl_i0_b1 _710_/D _442_/ZN rst_n i0_b1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xl_r2_b4 _716_/D _438_/ZN rst_n r2_b4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_15_212 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_0_96 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_17_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_31_210 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_28_59 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_22_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_34_80 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_685_ _685_/D _688_/CLK _685_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_29_123 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_29_156 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_39_36 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+Xl_v0_c2 _711_/D _437_/ZN rst_n v0_c2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_20_71 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_35_137 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_470_ spk_in[7] spk_in[23] _470_/S uo_out[7] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__mux2_2
+X_668_ _668_/D _725_/RN _725_/CLK _668_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_599_ _622_/C _599_/A2 _600_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XFILLER_17_137 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_1_203 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_25_170 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_32_107 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_384_ _373_/B _384_/A2 _392_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_453_ _673_/Q _672_/Q _674_/Q _675_/Q _453_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or4_1
+X_522_ _508_/S _522_/A2 _523_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+Xg_reg\[8\].g_bit\[2\].genblk1.g_l.genblk1.g_d.u_l _711_/D _434_/ZN rst_n _472_/S
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xclkbuf_0_u_lif.d_clk u_lif.u_cg.u_icg/Q clkbuf_0_u_lif.d_clk/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
+Xl_i3_b1 _709_/D _440_/ZN rst_n i3_b1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[6\].g_bit\[3\].genblk1.g_l.g_c.u_l _712_/D _436_/ZN rst_n cfg_out[3] VDD VDD
++ VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_36_59 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+XTAP_TAPCELL_ROW_9_122 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_13_173 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XTAP_TAPCELL_ROW_15_146 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_367_ ui_in[3] _367_/A2 rt_out[0] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+X_436_ _438_/A1 _440_/A2 _436_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_505_ _634_/S _479_/B _478_/Z _694_/Q _505_/C _506_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai221_1
+XTAP_TAPCELL_ROW_38_238 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_10_187 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_6_103 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_6_169 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+X_419_ _717_/D _718_/D _415_/Z _419_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+Xl_i0_b2 _711_/D _442_/ZN rst_n i0_b2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[16\].g_bit\[3\].genblk1.g_l.g_c.u_l _712_/D _419_/ZN rst_n cfg_out[18] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_0_42 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_21_205 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_31_211 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[22\].g_bit\[4\].genblk1.g_l.g_c.u_l _713_/D _413_/ZN rst_n cfg_out[67] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[12\].g_bit\[0\].genblk1.g_l.genblk1.g_d.u_l _709_/D _429_/ZN rst_n _636_/B
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_28_27 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+X_684_ _684_/D _688_/CLK _684_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+Xl_v0_c3 _712_/D _437_/ZN rst_n v0_c3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_19_190 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_28_190 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+X_667_ _667_/D _725_/RN _725_/CLK _667_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_598_ _697_/Q _660_/Q _599_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+X_383_ _404_/A3 _400_/A1 _382_/I probe_rsel[0] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+X_452_ _673_/Q _672_/Q _452_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+X_521_ _521_/A1 _525_/A2 _521_/B1 _518_/Z _521_/C _522_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai221_1
+XFILLER_16_160 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_31_130 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xl_i3_b2 _710_/D _440_/ZN rst_n i3_b2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[11\].g_bit\[3\].genblk1.g_l.genblk1.g_d.u_l _712_/D _431_/ZN rst_n _324_/I
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_719_ _719_/D _720_/CLK _720_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_39_274 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_7_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_15_147 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_9_123 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_366_ _373_/B _371_/B _366_/A3 probe_sel_adex VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+X_435_ _438_/A1 _439_/A2 _435_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_504_ _697_/Q _503_/Z _504_/B _655_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_36_244 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_36_277 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_38_239 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_27_277 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_18_244 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_349_ _654_/A1 _631_/C _516_/A2 _695_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+X_418_ _428_/A1 _718_/D _415_/Z _418_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+Xl_i0_b3 _712_/D _442_/ZN rst_n i0_b3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XTAP_TAPCELL_ROW_34_220 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XFILLER_0_10 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_23_50 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XFILLER_23_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_2_173 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_29_Left_69 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xg_reg\[18\].g_bit\[0\].genblk1.g_l.g_c.u_l _709_/D _417_/ZN rst_n cfg_out[31] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[10\].g_bit\[6\].genblk1.g_l.genblk1.g_d.u_l _715_/D _432_/ZN rst_n _616_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_34_82 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xg_reg\[17\].g_bit\[4\].genblk1.g_l.g_c.u_l _713_/D _418_/ZN rst_n cfg_out[27] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_683_ _683_/D _688_/CLK _683_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_22_4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xl_v0_c4 _713_/D _437_/ZN rst_n v0_c4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_35_139 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_666_ _666_/D _695_/RN _725_/CLK _666_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_597_ _677_/Q _580_/Z _597_/A3 _597_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__xor3_1
+XFILLER_1_205 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_34_172 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_16_Left_56 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_520_ _696_/Q _519_/Z _521_/C VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XFILLER_0_271 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_17_139 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_31_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_18_156 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_382_ _382_/I _402_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+X_451_ _505_/C _451_/A2 _631_/C _698_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_718_ _718_/D _720_/CLK _719_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_649_ _650_/A1 _650_/A2 _649_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+Xl_i3_b3 _711_/D _440_/ZN rst_n i3_b3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_13_142 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_13_197 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_26_61 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+X_365_ _375_/B _371_/B _366_/A3 probe_sel_d1 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+X_434_ _442_/A2 _430_/Z _434_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_503_ _629_/A1 _485_/I _503_/A3 _503_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__xor3_1
+XFILLER_33_259 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+XFILLER_38_2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XPHY_EDGE_ROW_16_Right_16 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XPHY_EDGE_ROW_25_Right_25 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_348_ _656_/Q _590_/C _653_/C _516_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand3_1
+X_417_ _417_/A1 _415_/Z _417_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Xl_i0_b4 _713_/D _442_/ZN rst_n i0_b4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XPHY_EDGE_ROW_34_Right_34 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_34_221 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XPHY_EDGE_ROW_4_Left_44 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_682_ _682_/D _688_/CLK _682_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XPHY_EDGE_ROW_2_Right_2 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+Xl_v0_c5 _714_/D _437_/ZN rst_n v0_c5 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+Xg_reg\[19\].g_bit\[1\].genblk1.g_l.g_c.u_l _710_/D _416_/ZN rst_n cfg_out[40] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_20_52 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_28_181 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_29_94 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+Xhold50 _688_/Q _687_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_30 uio_oe[0] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tieh
+Xg_reg\[18\].g_bit\[5\].genblk1.g_l.g_c.u_l _714_/D _417_/ZN rst_n cfg_out[36] VDD
++ VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_665_ _665_/D _695_/RN _725_/CLK _665_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_596_ _580_/Z _632_/A1 _595_/Z _632_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+XPHY_EDGE_ROW_33_Left_73 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+X_381_ _381_/A1 _381_/A2 _382_/I VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__or2_1
+X_450_ _698_/Q _516_/A2 _451_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+Xg_reg\[14\].g_bit\[1\].genblk1.g_l.genblk1.g_d.u_l _710_/D _425_/ZN rst_n _587_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_16_162 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_39_265 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_18_157 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_26_190 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xl_i3_b4 _712_/D _440_/ZN rst_n i3_b4 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+X_717_ _717_/D _720_/CLK _718_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_648_ _648_/A1 _648_/A2 _648_/B _650_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+X_579_ _681_/Q _485_/I _627_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+X_433_ _441_/A2 _430_/Z _433_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+X_502_ _696_/Q _693_/D _697_/Q _504_/B VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+XFILLER_13_165 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_364_ _311_/I _404_/A3 _366_/A3 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nand2_1
+XFILLER_27_279 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XFILLER_33_227 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_32
+XFILLER_37_72 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+XTAP_TAPCELL_ROW_11_130 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_347_ _644_/A1 _657_/Q _645_/B _506_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor3_1
+X_416_ _416_/A1 _415_/Z _416_/ZN VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__nor2_1
+XFILLER_32_271 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XFILLER_5_150 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+XPHY_EDGE_ROW_20_Left_60 VDD VSS gf180mcu_fd_sc_mcu7t5v0__endcap
+XTAP_TAPCELL_ROW_34_222 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+Xg_reg\[13\].g_bit\[4\].genblk1.g_l.genblk1.g_d.u_l _713_/D _427_/ZN rst_n _566_/A1
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_18_52 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_2
+X_681_ _681_/D _688_/CLK _681_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+XFILLER_7_245 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+Xhold51 _687_/Q _686_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+Xneuron_ctrl_20 cfg_out[54] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tiel
+Xneuron_ctrl_31 uio_oe[1] VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__tieh
+Xhold40 _684_/Q _683_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dlyc_1
+X_664_ _664_/D _695_/RN _723_/CLK _664_/Q VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+X_595_ _677_/Q _597_/A3 _595_/Z VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__and2_1
+XFILLER_34_174 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+X_380_ _373_/B _384_/A2 _380_/B _380_/C _381_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+Xg_reg\[12\].g_bit\[7\].genblk1.g_l.genblk1.g_d.u_l _716_/D _429_/ZN rst_n _644_/A2
++ VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__latrnq_1
+XFILLER_16_174 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__fill_1
+XTAP_TAPCELL_ROW_18_158 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+XTAP_TAPCELL_ROW_26_191 VDD VSS gf180mcu_fd_sc_mcu7t5v0__filltie
+X_716_ _716_/D _720_/CLK _717_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__dffq_1
+X_647_ _647_/A1 _647_/A2 _647_/B _648_/A2 VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__oai21_1
+X_578_ _578_/A1 _577_/B _578_/B _670_/D VDD VDD VSS VSS gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+.ends
+

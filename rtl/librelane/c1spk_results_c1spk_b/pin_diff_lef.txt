@@ -1,0 +1,13 @@
+ADDED probe_en_c4 Metal3 0.0 96.32 0.56 96.88 W 86.0
+ADDED probe_sel_bay[0] Metal3 0.0 3.36 0.56 3.92 W 3.0
+ADDED probe_sel_bay[1] Metal3 0.0 5.6 0.56 6.16 W 5.0
+ADDED probe_sel_bay[2] Metal3 0.0 7.84 0.56 8.4 W 7.0
+ADDED spk_in[16] Metal3 0.0 2.24 0.56 2.8 W 2.0
+ADDED spk_in[17] Metal3 0.0 4.48 0.56 5.04 W 4.0
+ADDED spk_in[18] Metal3 0.0 6.72 0.56 7.28 W 6.0
+ADDED spk_in[19] Metal3 0.0 8.96 0.56 9.52 W 8.0
+ADDED spk_in[20] Metal3 0.0 10.08 0.56 10.64 W 9.0
+ADDED spk_in[21] Metal3 0.0 11.2 0.56 11.76 W 10.0
+ADDED spk_in[22] Metal3 0.0 94.08 0.56 94.64 W 84.0
+ADDED spk_in[23] Metal3 0.0 99.68 0.56 100.24 W 89.0
+old 199 new 211 pins; OK: only additions

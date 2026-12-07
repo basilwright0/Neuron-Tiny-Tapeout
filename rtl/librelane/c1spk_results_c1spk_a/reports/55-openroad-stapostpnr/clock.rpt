@@ -1,0 +1,93 @@
+Clock: clk
+Sources: clk 
+Generated: no
+Virtual: yes
+Propagated: no
+Period: 25.000000
+
+===========================================================================
+report_clock_properties
+============================================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                  25.000000    0.000000 12.500000
+
+===========================================================================
+report_clock_latency
+============================================================================
+Clock clk
+rise -> rise
+    min     max
+0.000000 0.000000 source latency
+2.412075         network latency _699_/CLK
+        3.830913 network latency _687_/CLK
+---------------
+2.412075 3.830913 latency
+        1.418838 skew
+
+fall -> fall
+    min     max
+0.000000 0.000000 source latency
+2.475579         network latency _699_/CLK
+        3.655083 network latency _687_/CLK
+---------------
+2.475579 3.655083 latency
+        1.179505 skew
+
+
+
+===========================================================================
+report_clock_min_period
+============================================================================
+clk period_min = 24.84 fmax = 40.26
+Clock: sck
+Sources: ui_in[0] 
+Generated: no
+Virtual: yes
+Propagated: no
+Period: 50.000000
+
+===========================================================================
+report_clock_properties
+============================================================================
+Clock                   Period          Waveform
+----------------------------------------------------
+sck                  50.000000    0.000000 25.000000
+
+===========================================================================
+report_clock_latency
+============================================================================
+Clock sck
+rise -> rise
+    min     max
+0.000000 0.000000 source latency
+1.454222         network latency _714_/CLK
+        15.121602 network latency g_reg[17].g_bit[0].genblk1.g_l.g_c.u_l/E
+---------------
+1.454222 15.121602 latency
+        13.667380 skew
+
+rise -> fall
+    min     max
+0.000000 0.000000 source latency
+5.485910         network latency g_reg[23].g_bit[0].genblk1.g_l.genblk1.g_d.u_l/E
+        10.144510 network latency g_reg[8].g_bit[2].genblk1.g_l.genblk1.g_d.u_l/E
+---------------
+5.485910 10.144510 latency
+        4.658600 skew
+
+fall -> fall
+    min     max
+0.000000 0.000000 source latency
+1.496415         network latency _714_/CLK
+        1.564223 network latency _715_/CLK
+---------------
+1.496415 1.564223 latency
+        0.067807 skew
+
+
+
+===========================================================================
+report_clock_min_period
+============================================================================
+sck period_min = 8.17 fmax = 122.37
