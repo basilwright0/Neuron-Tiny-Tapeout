@@ -1,0 +1,58 @@
+## 180 nm, S-type neuron: area per neuron (um^2) and neurons/mm^2 (neuron + bias only)
+scheme,M,N=16,N=256,N=4096,per_mm2@16,per_mm2@256,per_mm2@4096
+T1,1,2907,956,834,344,1046,1199
+T1,4,6564,1185,848,152,844,1179
+T2,4,4046,3238,3187,247,309,314
+F,4,1387,801,765,721,1248,1307
+FL,4,2194,2018,2007,456,496,498
+HY,4,2435,1255,1181,411,797,847
+
+## AdEx-type core, 180 nm
+T1 7588 2209 1872
+F 2411 1825 1789
+HY 3459 2279 2205
+
+## per node, N=256, M=4 cell types, S-type: um^2 per neuron (neuron+bias)
+node,T1,T2,F,FL,HY,synapse_K64_4b(est)
+180,1185,3238,801,2018,1255,2944
+130,1007,2173,694,1786,974,1536
+90,726,1507,519,1502,709,640
+65,518,1043,386,1322,515,333
+40,381,755,303,1186,394,155
+28,299,562,251,1141,317,81
+16FF,222,377,206,841,245,47
+7,183,290,182,753,210,17
+
+## per node, N=4096, M=4 cell types, S-type: um^2 per neuron (neuron+bias)
+node,T1,T2,F,FL,HY,synapse_K64_4b(est)
+180,848,3187,765,2007,1181,2944
+130,748,2137,663,1777,920,1536
+90,543,1481,497,1496,670,640
+65,376,1022,367,1317,484,333
+40,273,739,288,1181,370,155
+28,217,550,240,1138,298,81
+16FF,170,369,199,838,234,47
+7,145,285,177,752,201,17
+
+## network neurons/mm^2 per node (N=4096, M=4): F and T1, without / with the K=64 synapse estimate
+node,F,F+syn,T1,T1+syn,HY,HY+syn,digital_LIF
+180,1307,270,1179,264,847,242,65
+130,1507,455,1336,438,1088,407,141
+90,2013,880,1841,845,1493,763,244
+65,2721,1428,2656,1410,2064,1224,484
+40,3473,2258,3660,2336,2701,1904,903
+28,4165,3112,4599,3348,3353,2635,1735
+16FF,5021,4056,5867,4591,4277,3556,4285
+7,5661,5157,6919,6180,4979,4584,12614
+
+## break-even N (180, S-type): F-local vs T1 (M=1,4); F vs T1
+FL stops winning vs T1(M=1) at N=26
+FL stops winning vs T1(M=4) at N=76
+180: T1(M=4) overtakes F at N=None; T1 overtakes HY at N=211; T1(M=1) overtakes F at N=None; F vs FL crossing=6
+130: T1(M=4) overtakes F at N=None; T1 overtakes HY at N=317; T1(M=1) overtakes F at N=None; F vs FL crossing=6
+90: T1(M=4) overtakes F at N=None; T1 overtakes HY at N=301; T1(M=1) overtakes F at N=None; F vs FL crossing=5
+65: T1(M=4) overtakes F at N=None; T1 overtakes HY at N=272; T1(M=1) overtakes F at N=None; F vs FL crossing=4
+40: T1(M=4) overtakes F at N=1269; T1 overtakes HY at N=234; T1(M=1) overtakes F at N=317; F vs FL crossing=4
+28: T1(M=4) overtakes F at N=703; T1 overtakes HY at N=211; T1(M=1) overtakes F at N=180; F vs FL crossing=3
+16FF: T1(M=4) overtakes F at N=387; T1 overtakes HY at N=171; T1(M=1) overtakes F at N=101; F vs FL crossing=3
+7: T1(M=4) overtakes F at N=272; T1 overtakes HY at N=139; T1(M=1) overtakes F at N=69; F vs FL crossing=None
