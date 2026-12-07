@@ -1,0 +1,39 @@
+* NGSPICE file created from e3_syn.ext - technology: gf180mcuD
+
+.subckt e3_syn en_a rsel sub abus vbn_prb sta stb vreset grp_en en_b vbp_syn vss vdd
+X0 vss vbn_prb a_2136_1100# vss nfet_03v3 ad=0.52p pd=2.52u as=0.49p ps=2.54u w=2u l=2u
+X1 a_5612_2028# vbp_syn a_2404_340# vdd pfet_03v3 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=6.4u
+X2 vreset a_2964_296# na vss nfet_03v3 ad=0.26p pd=1.52u as=0.44p ps=2.88u w=1u l=0.5u
+X3 nb sta a_3436_340# vss nfet_03v3 ad=0.13p pd=1.02u as=0.22p ps=1.88u w=0.5u l=0.28u
+X4 vdd nb a_2236_340# vss nfet_03v3 ad=1.76p pd=8.88u as=0.93p ps=4.54u w=4u l=2u
+X5 a_5612_2028# vbp_syn a_2404_340# vdd pfet_03v3 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=6.4u
+X6 a_2236_340# en_b a_3148_1100# vss nfet_03v3 ad=0.93p pd=4.54u as=0.49p ps=2.54u w=1u l=0.28u
+X7 a_7540_266# vbp_syn a_3436_340# vdd pfet_03v3 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=6.4u
+X8 vss sta a_3436_340# vdd pfet_03v3 ad=0.26p pd=1.52u as=0.44p ps=2.88u w=1u l=0.28u
+X9 a_3740_340# stb nb vss nfet_03v3 ad=0.22p pd=1.88u as=0.13p ps=1.02u w=0.5u l=0.28u
+X10 a_2236_340# en_b a_2124_340# vss nfet_03v3 ad=0.44p pd=2.88u as=0.14p ps=1.28u w=1u l=0.28u
+X11 a_2136_1100# en_a a_1484_340# vss nfet_03v3 ad=0.49p pd=2.54u as=0.93p ps=4.54u w=1u l=0.28u
+X12 a_3740_340# stb vss vdd pfet_03v3 ad=0.44p pd=2.88u as=0.26p ps=1.52u w=1u l=0.28u
+X13 na stb a_2404_340# vss nfet_03v3 ad=0.13p pd=1.02u as=0.22p ps=1.88u w=0.5u l=0.28u
+X14 a_2964_296# grp_en vss vss nfet_03v3 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.28u
+X15 a_2124_340# rsel a_2012_340# vss nfet_03v3 ad=0.14p pd=1.28u as=0.14p ps=1.28u w=1u l=0.28u
+X16 abus sub a_1740_340# vss nfet_03v3 ad=0.26p pd=1.52u as=0.14p ps=1.28u w=1u l=0.28u
+X17 vss na vss vss nfet_03v3 ad=4.1844p pd=19.9u as=18.2176p ps=87.52u w=9.51u l=5.2u
+X18 vss sta a_2708_340# vdd pfet_03v3 ad=0.26p pd=1.52u as=0.44p ps=2.88u w=1u l=0.28u
+X19 a_5612_2028# vbp_syn a_2708_340# vdd pfet_03v3 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=6.4u
+X20 a_5612_2028# vbp_syn a_2404_340# vdd pfet_03v3 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=6.4u
+X21 a_2404_340# stb vss vdd pfet_03v3 ad=0.44p pd=2.88u as=0.26p ps=1.52u w=1u l=0.28u
+X22 a_1740_340# rsel a_1628_340# vss nfet_03v3 ad=0.14p pd=1.28u as=0.14p ps=1.28u w=1u l=0.28u
+X23 vss nb vss vss nfet_03v3 ad=4.1844p pd=19.9u as=0 ps=0 w=9.51u l=5.2u
+X24 a_2964_296# grp_en vdd vdd pfet_03v3 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=0.28u
+X25 a_3148_1100# vbn_prb vss vss nfet_03v3 ad=0.49p pd=2.54u as=0.52p ps=2.52u w=2u l=2u
+X26 a_7540_266# vbp_syn a_3740_340# vdd pfet_03v3 ad=2.64p pd=12.88u as=2.64p ps=12.88u w=6u l=6.4u
+X27 a_7540_266# a_2964_296# vdd vdd pfet_03v3 ad=0.44p pd=2.88u as=0.26p ps=1.52u w=1u l=2u
+X28 a_2708_340# sta na vss nfet_03v3 ad=0.22p pd=1.88u as=0.13p ps=1.02u w=0.5u l=0.28u
+X29 vdd a_2964_296# a_5612_2028# vdd pfet_03v3 ad=0.26p pd=1.52u as=0.44p ps=2.88u w=1u l=2u
+X30 a_1628_340# en_a a_1484_340# vss nfet_03v3 ad=0.14p pd=1.28u as=0.44p ps=2.88u w=1u l=0.28u
+X31 a_2012_340# sub abus vss nfet_03v3 ad=0.14p pd=1.28u as=0.26p ps=1.52u w=1u l=0.28u
+X32 nb a_2964_296# vreset vss nfet_03v3 ad=0.44p pd=2.88u as=0.26p ps=1.52u w=1u l=0.5u
+X33 a_1484_340# na vdd vss nfet_03v3 ad=0.93p pd=4.54u as=1.76p ps=8.88u w=4u l=2u
+.ends
+

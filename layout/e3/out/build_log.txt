@@ -1,0 +1,6 @@
+MAGIC_DRC_COUNT 0
+Netlists match uniquely.
+Final result: Circuits match uniquely.
+KLAYOUT_DRC_COUNT 2
+      2  PP.8b
+build rc=0

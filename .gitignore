@@ -34,3 +34,6 @@ gds/*.v
 
 # compact-cell library (layout B) incl. post-layout f-I logs
 !layout/compact/final/*.log
+
+# raw per-run ngspice outputs (120 MB, 1266 files); summaries are committed
+sim/tb/e3/results/raw/
